@@ -1,0 +1,62 @@
+# Refresh the Discover format-1 plugin index for GitHub topic dsh-plugins.
+#
+# The scanner and validator live here; downstream flake repositories vendor
+# the resulting plugins.index.json snapshot and pin its Git sources in their
+# own lock. The workflow runs before the deepseek-harnix refresh so that repo
+# fetches a freshly generated and validated index.
+name: Refresh plugin index
+
+on:
+  schedule:
+    # Daily, ahead of the downstream catalog refresh.
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-dsh-plugin-index
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      # Optional: configure APP_ID (repository variable) and APP_PRIVATE_KEY
+      # (repository secret) to scan at the installation rate limit instead of
+      # the default GitHub Actions token's per-repository limit.
+      - name: Generate scanner token
+        id: scan-token
+        if: ${{ vars.APP_ID != '' }}
+        uses: actions/create-github-app-token@v3.4.0
+        with:
+          app-id: ${{ vars.APP_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+
+      - name: Refresh and validate the Discover plugin index
+        env:
+          GITHUB_TOKEN: ${{ steps.scan-token.outputs.token || secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 scripts/gen-plugin-index.py \
+            --output plugins.index.json \
+            --previous plugins.index.json \
+            --jobs 24
+          python3 scripts/check-plugin-index.py plugins.index.json
+
+      - name: Commit changed index
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- plugins.index.json; then
+            echo "plugin index unchanged"
+            exit 0
+          fi
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add plugins.index.json
+          git commit -m "chore(index): refresh topic dsh-plugins"
+          git push

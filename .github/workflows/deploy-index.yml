@@ -1,0 +1,37 @@
+name: Deploy Index to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up git identity
+        run: |
+          git config user.name "W1ngD1nGa5ter"
+          git config user.email "wangyiben1@outlook.com"
+
+      - name: Create gh-pages branch from main
+        run: |
+          git checkout -b gh-pages origin/main
+
+      - name: Remove stale content, copy index.json
+        run: |
+          git rm -rf .
+          cp plugins.index.json index.json
+
+      - name: Commit and push to gh-pages
+        run: |
+          git add index.json
+          git commit -m "Deploy index.json" || true
+          git push origin gh-pages

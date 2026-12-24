@@ -21,14 +21,21 @@ jobs:
           git config user.name "W1ngD1nGa5ter"
           git config user.email "wangyiben1@outlook.com"
 
-      - name: Create gh-pages branch from main
+      - name: Check out gh-pages branch
         run: |
-          git checkout -b gh-pages origin/main
+          set -euo pipefail
+          if git rev-parse --verify origin/gh-pages >/dev/null 2>&1; then
+            git checkout -B gh-pages origin/gh-pages
+          else
+            git checkout -b gh-pages origin/main
+          fi
 
       - name: Remove stale content, copy index.json
         run: |
+          set -euo pipefail
+          cp plugins.index.json "$RUNNER_TEMP/index.json"
           git rm -rf .
-          cp plugins.index.json index.json
+          cp "$RUNNER_TEMP/index.json" index.json
 
       - name: Commit and push to gh-pages
         run: |

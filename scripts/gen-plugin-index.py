@@ -19,6 +19,11 @@ document Discover reads): `scripts/check-plugin-index.py` validates it, and
 plugin catalog and lock. Each entry's npm `name` is the accepted package's
 own `package.json` `name`; it is never derived from a repository slug.
 
+Each plugin is also classified by its repository's GitHub topics (the labels
+GitHub shows on the repository): those topics become the root
+`metadata.labels` declarations and the plugin's `metadata.labels` list, with
+the discovery topic itself omitted because every scanned repository has it.
+
 Usage:
     ./scripts/gen-plugin-index.py --output plugins.index.json \
         --previous plugins.index.json
@@ -472,6 +477,7 @@ def repo_metadata(full_name: str, token: str | None) -> dict | None:
         "description": data.get("description"),
         "stargazers_count": data.get("stargazers_count", 0),
         "html_url": data.get("html_url", f"https://github.com/{full_name}"),
+        "topics": data.get("topics") or [],
     }
 
 
@@ -813,7 +819,34 @@ def dsh_range(manifest: dict) -> str | None:
     return None
 
 
-def display_fields(manifest: dict, repo_meta: dict, package_dir: str) -> dict:
+def repo_labels(repo_meta: dict, discovery_topic: str | None = None) -> list[str]:
+    """GitHub repository topics as Discover label ids, deduplicated and sorted.
+
+    The discovery topic is the scan predicate (every repository found through
+    the topic search carries it), so it is not a classification label.
+    """
+    raw = repo_meta.get("topics")
+    if not isinstance(raw, list):
+        return []
+    labels: list[str] = []
+    seen: set[str] = set()
+    for value in raw:
+        if not isinstance(value, str):
+            continue
+        label = value.strip()
+        if not label or label in seen:
+            continue
+        if discovery_topic and label.lower() == discovery_topic.lower():
+            continue
+        seen.add(label)
+        labels.append(label)
+    return sorted(labels)
+
+
+def display_fields(
+    manifest: dict, repo_meta: dict, package_dir: str,
+    labels: list[str] | None = None,
+) -> dict:
     entry: dict = {}
     description = text(manifest.get("description"))
     if description:
@@ -840,6 +873,8 @@ def display_fields(manifest: dict, repo_meta: dict, package_dir: str) -> dict:
             repository["directory"] = directory
     entry["repository"] = repository
     metadata: dict = {}
+    if labels:
+        metadata["labels"] = labels
     keywords = manifest.get("keywords")
     if isinstance(keywords, list) and all(isinstance(k, str) for k in keywords):
         metadata["keywords"] = keywords
@@ -938,7 +973,9 @@ def discover_packages(repo_meta: dict, ref: str, token: str | None) -> list[tupl
     return candidates
 
 
-def process_repo(repo_meta: dict, token: str | None) -> list[dict]:
+def process_repo(
+    repo_meta: dict, token: str | None, discovery_topic: str | None = None,
+) -> list[dict]:
     repo = repo_meta["full_name"]
     branch = repo_meta.get("default_branch") or "main"
     # Read the branch first: repositories without a bundle should not pay for
@@ -951,6 +988,7 @@ def process_repo(repo_meta: dict, token: str | None) -> list[dict]:
     sha = commit_sha(repo, branch, token)
     entries = []
     timestamp = publish_timestamp(repo_meta)
+    labels = repo_labels(repo_meta, discovery_topic)
     for directory, _manifest in packages:
         manifest = raw_manifest(repo, sha, directory)
         if not (is_bundle(manifest) and not is_private(manifest)):
@@ -988,7 +1026,7 @@ def process_repo(repo_meta: dict, token: str | None) -> list[dict]:
         if range_text is not None:
             version_entry["engines"] = {"dsh": range_text}
         entry = {"name": name, "title": name,
-                 **display_fields(manifest, repo_meta, directory),
+                 **display_fields(manifest, repo_meta, directory, labels),
                  "versions": [version_entry]}
         entries.append(entry)
     return entries
@@ -1006,6 +1044,7 @@ def repo_of_entry(entry: dict) -> str | None:
 def build_index(
     repos: list[dict], token: str | None, jobs: int,
     previous_plugins: list[dict] | None = None,
+    discovery_topic: str | None = TOPIC,
 ) -> dict:
     plugins: list[dict] = []
     seen: dict[str, str] = {}
@@ -1018,7 +1057,10 @@ def build_index(
         if repo is not None:
             previous_by_repo.setdefault(repo, []).append(entry)
     with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as pool:
-        futures = {pool.submit(process_repo, meta, token): meta["full_name"] for meta in repos}
+        futures = {
+            pool.submit(process_repo, meta, token, discovery_topic): meta["full_name"]
+            for meta in repos
+        }
         completed = 0
         for future in concurrent.futures.as_completed(futures):
             repo = futures[future]
@@ -1045,20 +1087,32 @@ def build_index(
             seen[name] = repo
             plugins.append(entry)
     plugins.sort(key=lambda p: p["name"])
+    used_labels: set[str] = set()
+    for plugin in plugins:
+        plugin_metadata = plugin.get("metadata")
+        if not is_object(plugin_metadata):
+            continue
+        for label in plugin_metadata.get("labels") or []:
+            if isinstance(label, str) and label:
+                used_labels.add(label)
+    metadata: dict = {}
+    if used_labels:
+        metadata["labels"] = {
+            label: {"title": {"en": label}} for label in sorted(used_labels)
+        }
+    metadata["sortKeys"] = {
+        "github_stars": {
+            "title": {"en": "GitHub stars"},
+            "order": "desc",
+        },
+    }
     return {
         "format": 1,
         "title": {"en": "dsh-plugins"},
         "description": {
             "en": "DSH plugins published under the GitHub topic dsh-plugins.",
         },
-        "metadata": {
-            "sortKeys": {
-                "github_stars": {
-                    "title": {"en": "GitHub stars"},
-                    "order": "desc",
-                },
-            },
-        },
+        "metadata": metadata,
         "plugins": plugins,
     }
 
@@ -1107,6 +1161,7 @@ def main() -> None:
                 "description": item.get("description"),
                 "stargazers_count": item.get("stargazers_count", 0),
                 "html_url": item.get("html_url", f"https://github.com/{item['full_name']}"),
+                "topics": item.get("topics") if isinstance(item.get("topics"), list) else [],
             })
         repos.sort(key=lambda r: r["full_name"])
     else:
@@ -1123,7 +1178,7 @@ def main() -> None:
 
     say(f"scanning {len(repos)} repositories from topic {args.topic}")
     started = time.monotonic()
-    index = build_index(repos, args.token, args.jobs, previous_plugins)
+    index = build_index(repos, args.token, args.jobs, previous_plugins, args.topic)
     output = json.dumps(index, indent=2, ensure_ascii=False) + "\n"
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(output)

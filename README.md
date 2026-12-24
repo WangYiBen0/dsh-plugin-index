@@ -24,6 +24,14 @@ therefore be published as `@scope/foo`, and a repository whose name differs
 from its package name still appears under the manifest's npm name. Duplicate
 npm names are filtered deterministically after inspecting all candidates.
 
+## Classification labels
+
+Each repository's GitHub topics become Discover labels, so plugins can be
+filtered by the labels the repository owner assigned on GitHub. The root
+`metadata.labels` table declares every label in use and each plugin's
+`metadata.labels` lists its own topics (sorted, deduplicated, with the scan
+topic `dsh-plugins` omitted because every scanned repository carries it).
+
 ## Usage
 
 ```console

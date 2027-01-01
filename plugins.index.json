@@ -4228,6 +4228,11 @@
           "en": "file-preview"
         }
       },
+      "file-reference": {
+        "title": {
+          "en": "file-reference"
+        }
+      },
       "file-system-access": {
         "title": {
           "en": "file-system-access"
@@ -6036,6 +6041,11 @@
       "lvgl8": {
         "title": {
           "en": "lvgl8"
+        }
+      },
+      "m10cloud": {
+        "title": {
+          "en": "m10cloud"
         }
       },
       "mac": {
@@ -12238,12 +12248,12 @@
       },
       "versions": [
         {
-          "version": "1.5.0",
-          "publishTimestamp": 1798690927,
+          "version": "1.5.1",
+          "publishTimestamp": 1798783671,
           "source": {
             "type": "git",
             "url": "https://github.com/Alice39s/agent-stash",
-            "commit": "ab9cf0b58defae62d66a43e863a47ceb23bcd13b"
+            "commit": "3ff43883e122e3f1eaf09c15ddb49a58e11a55d1"
           },
           "engines": {
             "dsh": ">=0.2.1-alpha.2"
@@ -12831,11 +12841,11 @@
       "versions": [
         {
           "version": "0.5.3",
-          "publishTimestamp": 1792981445,
+          "publishTimestamp": 1798710082,
           "source": {
             "type": "git",
             "url": "https://github.com/alin-ever/dsh-plugin-autoqueue",
-            "commit": "ccdf4b6390afdf235e6f46cacef357f2e4d2a7aa"
+            "commit": "4aa4fb098f9d19e66c7743c5b330a9f4cf54fdd2"
           },
           "engines": {
             "dsh": ">=0.1.1-rc.2"
@@ -14208,7 +14218,7 @@
           "provider"
         ],
         "sortKeys": {
-          "github_stars": 115
+          "github_stars": 117
         }
       },
       "versions": [
@@ -14674,11 +14684,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798707724,
+          "publishTimestamp": 1798795592,
           "source": {
             "type": "git",
             "url": "https://github.com/Bemly/dsh-plug",
-            "commit": "302e93e3bfe1273a62a5a9ffda28d97c5fb68d95",
+            "commit": "b70ce28a3e14f7258812ae094302fd91725012d1",
             "path": "bundles/ida-mcp"
           }
         }
@@ -16570,7 +16580,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 199
+          "github_stars": 203
         }
       },
       "versions": [
@@ -18498,7 +18508,7 @@
           "safe-mode"
         ],
         "sortKeys": {
-          "github_stars": 178
+          "github_stars": 179
         }
       },
       "versions": [
@@ -18614,7 +18624,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 51
+          "github_stars": 52
         }
       },
       "versions": [
@@ -18642,7 +18652,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 3
+          "github_stars": 4
         }
       },
       "versions": [
@@ -19678,15 +19688,12 @@
       },
       "versions": [
         {
-          "version": "0.5.2",
-          "publishTimestamp": 1798070810,
+          "version": "0.6.0",
+          "publishTimestamp": 1798725417,
           "source": {
             "type": "git",
             "url": "https://github.com/dotdance/dsh-skill-scope",
-            "commit": "c79b4ef38d1b6d7ed5b41df72605f16ac36553a2"
-          },
-          "engines": {
-            "dsh": ">=0.2.3-alpha.1 <0.6.0-0"
+            "commit": "4e46caf5c167d16ed6779fe77197a8e4fad20a2d"
           }
         }
       ]
@@ -20154,7 +20161,7 @@
       "versions": [
         {
           "version": "0.1.31",
-          "publishTimestamp": 1798652667,
+          "publishTimestamp": 1798751695,
           "source": {
             "type": "git",
             "url": "https://github.com/cherrchen/dsh-plugin-multi-root-workspace",
@@ -21386,7 +21393,7 @@
       "versions": [
         {
           "version": "1.6.5",
-          "publishTimestamp": 1798705613,
+          "publishTimestamp": 1798715262,
           "source": {
             "type": "git",
             "url": "https://github.com/FtShare-Lab/dsh-plugin-fft-bundle",
@@ -21662,11 +21669,11 @@
       "versions": [
         {
           "version": "0.4.28",
-          "publishTimestamp": 1798677908,
+          "publishTimestamp": 1798763239,
           "source": {
             "type": "git",
             "url": "https://github.com/2BingLing/dsh-market",
-            "commit": "58dfdf54f569a522166c7e3c64ada644da51bb02",
+            "commit": "6288085304e4cb95f578b840200c25f4b2c1496b",
             "path": "plugin/ui"
           }
         }
@@ -21984,14 +21991,14 @@
       "versions": [
         {
           "version": "2.0.0",
-          "publishTimestamp": 1798437307,
+          "publishTimestamp": 1798714060,
           "source": {
             "type": "git",
             "url": "https://github.com/dsh-plugins/dsh-auxiliary",
-            "commit": "2e3424fa5c070298320072a111bd8082d3c53901"
+            "commit": "ba8133bde237ca3e1e0b2db3c3b90f1d91a0efd0"
           },
           "engines": {
-            "dsh": "^0.4.0-rc.1"
+            "dsh": "^0.4.1-alpha.1"
           }
         }
       ]
@@ -22038,14 +22045,14 @@
       "versions": [
         {
           "version": "0.1.2",
-          "publishTimestamp": 1798437626,
+          "publishTimestamp": 1798714018,
           "source": {
             "type": "git",
             "url": "https://github.com/dsh-plugins/dsh-image-annotate",
-            "commit": "b9db84a797664714ef690790d5a0f45b68a9e9dd"
+            "commit": "a0506533bb3a2b964e5caa43a18980c7f2756a63"
           },
           "engines": {
-            "dsh": "^0.4.0-rc.1"
+            "dsh": "^0.4.1-alpha.1"
           }
         }
       ]
@@ -22114,14 +22121,14 @@
       "versions": [
         {
           "version": "2.0.0",
-          "publishTimestamp": 1798437619,
+          "publishTimestamp": 1798714054,
           "source": {
             "type": "git",
             "url": "https://github.com/dsh-plugins/dsh-network-settings",
-            "commit": "70c7569a59ee5bf031fe7f0f76fde9e8c462919f"
+            "commit": "f0758aa4f586b3a686e09a05ada04b3df7da619d"
           },
           "engines": {
-            "dsh": "^0.4.0-rc.1"
+            "dsh": "^0.4.1-alpha.1"
           }
         }
       ]
@@ -22157,14 +22164,14 @@
       "versions": [
         {
           "version": "2.0.0",
-          "publishTimestamp": 1798437621,
+          "publishTimestamp": 1798714077,
           "source": {
             "type": "git",
             "url": "https://github.com/dsh-plugins/dsh-thought-buddy",
-            "commit": "d3a27ade9ca7721f662d916550137d73dc086646"
+            "commit": "8903adc53b0bd5760c52ec3c0bcab8e7abba2d8e"
           },
           "engines": {
-            "dsh": "^0.4.0-rc.1"
+            "dsh": "^0.4.1-alpha.1"
           }
         }
       ]
@@ -22469,11 +22476,11 @@
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1798641628,
+          "publishTimestamp": 1798791519,
           "source": {
             "type": "git",
             "url": "https://github.com/Xin-zimu/dsh-plugin-visualize",
-            "commit": "498cc5ba9dd84f8f40ce911c13f10d925668295d"
+            "commit": "a46c3856e099bff391ca9c0738cd6b627272ccee"
           },
           "engines": {
             "dsh": ">=0.2.1-alpha.4"
@@ -22563,7 +22570,7 @@
       "versions": [
         {
           "version": "0.5.0",
-          "publishTimestamp": 1798507648,
+          "publishTimestamp": 1798779277,
           "source": {
             "type": "git",
             "url": "https://github.com/silverze/dsh-work-plugin",
@@ -22664,11 +22671,11 @@
       "versions": [
         {
           "version": "0.3.2",
-          "publishTimestamp": 1798565649,
+          "publishTimestamp": 1798796636,
           "source": {
             "type": "git",
             "url": "https://github.com/yifanwww/dsh-plugins",
-            "commit": "9918fba172e10234d2c9168b61224942d723d984",
+            "commit": "4fc60e4127fe215924c01f076bd7a59231b89b36",
             "path": "plugins/composer-focus"
           },
           "engines": {
@@ -22717,11 +22724,11 @@
       "versions": [
         {
           "version": "0.1.3",
-          "publishTimestamp": 1798565649,
+          "publishTimestamp": 1798796636,
           "source": {
             "type": "git",
             "url": "https://github.com/yifanwww/dsh-plugins",
-            "commit": "9918fba172e10234d2c9168b61224942d723d984",
+            "commit": "4fc60e4127fe215924c01f076bd7a59231b89b36",
             "path": "plugins/find"
           },
           "engines": {
@@ -22769,12 +22776,12 @@
       },
       "versions": [
         {
-          "version": "0.4.3",
-          "publishTimestamp": 1798565649,
+          "version": "0.5.0",
+          "publishTimestamp": 1798796636,
           "source": {
             "type": "git",
             "url": "https://github.com/yifanwww/dsh-plugins",
-            "commit": "9918fba172e10234d2c9168b61224942d723d984",
+            "commit": "4fc60e4127fe215924c01f076bd7a59231b89b36",
             "path": "plugins/git-history"
           },
           "engines": {
@@ -22824,12 +22831,12 @@
       },
       "versions": [
         {
-          "version": "0.2.2",
-          "publishTimestamp": 1798565649,
+          "version": "0.3.0",
+          "publishTimestamp": 1798796636,
           "source": {
             "type": "git",
             "url": "https://github.com/yifanwww/dsh-plugins",
-            "commit": "9918fba172e10234d2c9168b61224942d723d984",
+            "commit": "4fc60e4127fe215924c01f076bd7a59231b89b36",
             "path": "plugins/mermaid"
           },
           "engines": {
@@ -22878,12 +22885,12 @@
       },
       "versions": [
         {
-          "version": "0.6.1",
-          "publishTimestamp": 1798565649,
+          "version": "0.7.0",
+          "publishTimestamp": 1798796636,
           "source": {
             "type": "git",
             "url": "https://github.com/yifanwww/dsh-plugins",
-            "commit": "9918fba172e10234d2c9168b61224942d723d984",
+            "commit": "4fc60e4127fe215924c01f076bd7a59231b89b36",
             "path": "plugins/os-notify"
           },
           "engines": {
@@ -22930,11 +22937,11 @@
       "versions": [
         {
           "version": "0.2.2",
-          "publishTimestamp": 1798565649,
+          "publishTimestamp": 1798796636,
           "source": {
             "type": "git",
             "url": "https://github.com/yifanwww/dsh-plugins",
-            "commit": "9918fba172e10234d2c9168b61224942d723d984",
+            "commit": "4fc60e4127fe215924c01f076bd7a59231b89b36",
             "path": "plugins/settings-plugins"
           },
           "engines": {
@@ -22982,12 +22989,12 @@
       },
       "versions": [
         {
-          "version": "0.2.2",
-          "publishTimestamp": 1798565649,
+          "version": "0.2.3",
+          "publishTimestamp": 1798796636,
           "source": {
             "type": "git",
             "url": "https://github.com/yifanwww/dsh-plugins",
-            "commit": "9918fba172e10234d2c9168b61224942d723d984",
+            "commit": "4fc60e4127fe215924c01f076bd7a59231b89b36",
             "path": "plugins/skill-creator"
           },
           "engines": {
@@ -23374,7 +23381,7 @@
           "arkui"
         ],
         "sortKeys": {
-          "github_stars": 6
+          "github_stars": 7
         }
       },
       "versions": [
@@ -26298,6 +26305,45 @@
       ]
     },
     {
+      "name": "@guoway/dsh-guoway-channel",
+      "title": "@guoway/dsh-guoway-channel",
+      "description": "果唯云客服 DeepSeek Harness 渠道插件：把访客消息接入 dsh Agent，并把回复发回访客。",
+      "author": "Guoway",
+      "repository": {
+        "url": "https://github.com/guowaytj/dsh-guoway-channel"
+      },
+      "metadata": {
+        "labels": [
+          "dsh-plugin"
+        ],
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "dsh-plugin",
+          "guoway",
+          "customer-service",
+          "channel"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1798717638,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/guowaytj/dsh-guoway-channel",
+            "commit": "7038ad575d5f287494d4d573cb138276d3922a85"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.2 <0.5.0"
+          }
+        }
+      ]
+    },
+    {
       "name": "@gurp-s/dsh-wsc",
       "title": "@gurp-s/dsh-wsc",
       "description": "WSC compaction for DeepSeek Harness: model-owned 80/85 pressure, provenance-preserving checkpoints, optional view-level denoise.",
@@ -26324,12 +26370,12 @@
       },
       "versions": [
         {
-          "version": "1.2.7",
-          "publishTimestamp": 1798595764,
+          "version": "1.2.8",
+          "publishTimestamp": 1798795360,
           "source": {
             "type": "git",
             "url": "https://github.com/Gurp-S/dsh-wsc",
-            "commit": "f85208fb4e1b341c5dd4b73dfd2c5382b763fd4d"
+            "commit": "04a7cc2a4647378a5afa600e642339a12210ddc0"
           },
           "engines": {
             "dsh": "*"
@@ -26554,7 +26600,7 @@
           "multi-agent"
         ],
         "sortKeys": {
-          "github_stars": 233
+          "github_stars": 234
         }
       },
       "versions": [
@@ -26619,7 +26665,7 @@
     {
       "name": "@having5548/dsh-notify",
       "title": "@having5548/dsh-notify",
-      "description": "DeepSeek Harness 通用通知插件：新会话 / 待审批 / 任务完成 / 任务中断时，在 GUI 内显示 Telegram 风格应用内通知；前台后台都会响提示音（前台页面内发声，后台由系统原生通知发声）；可选 QQ 机器人通知通道（默认关闭），仅通知、不回调。",
+      "description": "DeepSeek Harness 通用通知插件：新会话 / 待审批 / 任务完成 / 任务中断时，在 GUI 内显示 Telegram 风格应用内通知；前台后台都会响提示音（可选用内置音效或导入自定义音频，支持试听）；可选 QQ 机器人通知通道（默认关闭），仅通知、不回调。",
       "homepage": "https://github.com/CeruleanCode/dsh-notify#readme",
       "repository": {
         "url": "https://github.com/CeruleanCode/dsh-notify"
@@ -26645,12 +26691,12 @@
       },
       "versions": [
         {
-          "version": "0.8.1",
-          "publishTimestamp": 1798640925,
+          "version": "0.9.2",
+          "publishTimestamp": 1798794246,
           "source": {
             "type": "git",
             "url": "https://github.com/CeruleanCode/dsh-notify",
-            "commit": "f8abd9180c1311a49168379047e1311b40d2e2e3"
+            "commit": "0033d67f167fc09512f368fab4333dcb85f06553"
           }
         }
       ]
@@ -27818,7 +27864,7 @@
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1798673989,
+          "publishTimestamp": 1798772739,
           "source": {
             "type": "git",
             "url": "https://github.com/devockr/idsh",
@@ -27860,7 +27906,7 @@
       "versions": [
         {
           "version": "0.5.0",
-          "publishTimestamp": 1798673989,
+          "publishTimestamp": 1798772739,
           "source": {
             "type": "git",
             "url": "https://github.com/devockr/idsh",
@@ -27903,7 +27949,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798673989,
+          "publishTimestamp": 1798772739,
           "source": {
             "type": "git",
             "url": "https://github.com/devockr/idsh",
@@ -27947,7 +27993,7 @@
       "versions": [
         {
           "version": "0.1.2",
-          "publishTimestamp": 1798673989,
+          "publishTimestamp": 1798772739,
           "source": {
             "type": "git",
             "url": "https://github.com/devockr/idsh",
@@ -27993,7 +28039,7 @@
       "versions": [
         {
           "version": "0.0.2",
-          "publishTimestamp": 1798673989,
+          "publishTimestamp": 1798772739,
           "source": {
             "type": "git",
             "url": "https://github.com/devockr/idsh",
@@ -28429,12 +28475,12 @@
       },
       "versions": [
         {
-          "version": "0.1.5",
-          "publishTimestamp": 1798609277,
+          "version": "0.1.6",
+          "publishTimestamp": 1798783749,
           "source": {
             "type": "git",
             "url": "https://github.com/ipfans/dsh-prompt-hitchhiker",
-            "commit": "407ebaee17ea06e2a5704771ced647722f1d1077"
+            "commit": "cabec7a383b98130b5574974d5ae7e4e474634e8"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.2 <=0.4.0-rc.2"
@@ -29664,12 +29710,12 @@
       },
       "versions": [
         {
-          "version": "1.8.19",
-          "publishTimestamp": 1798682386,
+          "version": "1.8.19-alpha.1",
+          "publishTimestamp": 1798794782,
           "source": {
             "type": "git",
             "url": "https://github.com/kenz1117/dsh-ui-usage-billing",
-            "commit": "8f7ab7dd5e389f7781ea2e4fb86acbf5f7ca0e3f"
+            "commit": "01d45cad95e0d3840263592c6c8196eee83c9186"
           },
           "engines": {
             "dsh": ">=0.1.2-alpha.1"
@@ -31615,11 +31661,11 @@
       "versions": [
         {
           "version": "0.7.0",
-          "publishTimestamp": 1798515973,
+          "publishTimestamp": 1798788950,
           "source": {
             "type": "git",
             "url": "https://github.com/kirkchinese/harness-forge",
-            "commit": "7e99a56c892905482493bec239d0bd71788fa95b",
+            "commit": "793558d21f07a2b572f8cf5158f22044878f35f3",
             "path": "packages/plugin"
           },
           "engines": {
@@ -31933,11 +31979,11 @@
       "versions": [
         {
           "version": "0.0.0",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-acp-agents"
           },
           "engines": {
@@ -31979,11 +32025,11 @@
       "versions": [
         {
           "version": "0.1.2",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-context-cleaner"
           },
           "engines": {
@@ -32026,11 +32072,11 @@
       "versions": [
         {
           "version": "0.4.0",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-current-title"
           },
           "engines": {
@@ -32069,12 +32115,12 @@
       },
       "versions": [
         {
-          "version": "0.4.17",
-          "publishTimestamp": 1798709328,
+          "version": "0.5.0",
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-deep-view"
           },
           "engines": {
@@ -32124,11 +32170,11 @@
       "versions": [
         {
           "version": "0.3.18",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-dev-index"
           },
           "engines": {
@@ -32173,15 +32219,61 @@
       "versions": [
         {
           "version": "0.2.22",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-font"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@klarkxy/dsh-fxtwitter",
+      "title": "@klarkxy/dsh-fxtwitter",
+      "description": "FX Twitter: six read-only agent tools (x_post, x_thread, x_conversation, x_profile, x_user_media, x_user_articles) backed by the public FxTwitter API, with no login or API key.",
+      "repository": {
+        "url": "https://github.com/klarkxy/dsh-plugins",
+        "directory": "plugins/dsh-fxtwitter"
+      },
+      "metadata": {
+        "labels": [
+          "deepseek-harness",
+          "dsh-plugin",
+          "session-management",
+          "typescript"
+        ],
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "dsh-plugins",
+          "deepseek-harness",
+          "deepseek-harness-plugin",
+          "fxtwitter",
+          "twitter",
+          "x",
+          "tools"
+        ],
+        "sortKeys": {
+          "github_stars": 40
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798797195,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/klarkxy/dsh-plugins",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
+            "path": "plugins/dsh-fxtwitter"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.1"
           }
         }
       ]
@@ -32221,11 +32313,11 @@
       "versions": [
         {
           "version": "0.3.22",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-git-commit"
           },
           "engines": {
@@ -32270,11 +32362,11 @@
       "versions": [
         {
           "version": "0.2.24",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-model-hub"
           },
           "engines": {
@@ -32317,12 +32409,12 @@
       },
       "versions": [
         {
-          "version": "0.1.20",
-          "publishTimestamp": 1798709328,
+          "version": "0.1.21",
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-model-picker"
           },
           "engines": {
@@ -32360,11 +32452,11 @@
       "versions": [
         {
           "version": "0.1.16",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-newapi"
           },
           "engines": {
@@ -32406,11 +32498,11 @@
       "versions": [
         {
           "version": "0.1.13",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-prompt-override"
           },
           "engines": {
@@ -32452,11 +32544,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-quick-review"
           },
           "engines": {
@@ -32499,11 +32591,11 @@
       "versions": [
         {
           "version": "0.1.17",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-secret-manager"
           },
           "engines": {
@@ -32547,11 +32639,11 @@
       "versions": [
         {
           "version": "0.5.22",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-session-manager"
           },
           "engines": {
@@ -32594,11 +32686,11 @@
       "versions": [
         {
           "version": "0.1.11",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-sidebar-layout"
           },
           "engines": {
@@ -32640,11 +32732,11 @@
       "versions": [
         {
           "version": "0.1.11",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-tool-graph"
           },
           "engines": {
@@ -32689,11 +32781,11 @@
       "versions": [
         {
           "version": "0.4.18",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-unrestricted"
           },
           "engines": {
@@ -32742,11 +32834,11 @@
       "versions": [
         {
           "version": "0.3.22",
-          "publishTimestamp": 1798709328,
+          "publishTimestamp": 1798797195,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-plugins",
-            "commit": "945e56e76292d6f8da371b93e771412b95748cbe",
+            "commit": "555659072efba7dd8af958bdf1546e00c71d662d",
             "path": "plugins/dsh-zhihu"
           },
           "engines": {
@@ -32778,6 +32870,51 @@
             "type": "git",
             "url": "https://github.com/kobenfang/BigTimer",
             "commit": "88b11928177ca6a785b70ec082f332f62c290c06"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@konata9/dsh-mint",
+      "title": "@konata9/dsh-mint",
+      "description": "Switch DeepSeek Harness workspaces from a small Spotlight-style panel opened with Opt/Alt + M.",
+      "author": "Konata9",
+      "homepage": "https://github.com/Konata9/dsh-mint#readme",
+      "repository": {
+        "url": "https://github.com/Konata9/dsh-mint"
+      },
+      "metadata": {
+        "labels": [
+          "deepseek-harness",
+          "deepseek-harness-plugin",
+          "dsh",
+          "dsh-desktop",
+          "dsh-plugin"
+        ],
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "workspace",
+          "switcher",
+          "spotlight",
+          "shortcut"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1798710185,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Konata9/dsh-mint",
+            "commit": "cb47324c86783d8959b702fe10643dbf9f4b491f"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
           }
         }
       ]
@@ -33288,12 +33425,12 @@
       },
       "versions": [
         {
-          "version": "0.4.51",
-          "publishTimestamp": 1798468187,
+          "version": "0.4.52",
+          "publishTimestamp": 1798737935,
           "source": {
             "type": "git",
             "url": "https://github.com/LengMu-Cloud/dsh-whale-assistant",
-            "commit": "3995da168fb0debfdfc1fc990ac55e4c7124400a",
+            "commit": "88723fda8ee402bf38913c3b4720ce6ecd8248b1",
             "path": "whale-assistant"
           }
         }
@@ -33467,12 +33604,12 @@
       },
       "versions": [
         {
-          "version": "0.1.5",
-          "publishTimestamp": 1798509872,
+          "version": "0.1.6",
+          "publishTimestamp": 1798711190,
           "source": {
             "type": "git",
             "url": "https://github.com/lidaiyue/dsh-ai-news",
-            "commit": "02abf04071c12c5863c1beae7f5f03ed7548690f"
+            "commit": "b46253aaea0d651883dd0c5fb5302495dff9030c"
           },
           "engines": {
             "dsh": "^0.1.5-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-rc.1"
@@ -37224,17 +37361,17 @@
           "esm"
         ],
         "sortKeys": {
-          "github_stars": 480
+          "github_stars": 485
         }
       },
       "versions": [
         {
-          "version": "1.12.4",
-          "publishTimestamp": 1798629843,
+          "version": "1.12.5",
+          "publishTimestamp": 1798793353,
           "source": {
             "type": "git",
             "url": "https://github.com/MichengAI/dsh-archive-manager",
-            "commit": "9d9308148b3f375e3758f4c99074f949c68eb07b"
+            "commit": "e9714641da29d9b57afbe153a5937b6493bb99fb"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.5.0-0"
@@ -37398,7 +37535,7 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 12
+          "github_stars": 13
         }
       },
       "versions": [
@@ -37628,7 +37765,7 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 712
+          "github_stars": 713
         }
       },
       "versions": [
@@ -38029,7 +38166,7 @@
           "permissions"
         ],
         "sortKeys": {
-          "github_stars": 34
+          "github_stars": 35
         }
       },
       "versions": [
@@ -38223,12 +38360,12 @@
       },
       "versions": [
         {
-          "version": "0.4.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.5.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-auto-trust-all"
           }
         }
@@ -38253,12 +38390,12 @@
       },
       "versions": [
         {
-          "version": "0.3.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.4.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-boss-simulator"
           }
         }
@@ -38283,12 +38420,12 @@
       },
       "versions": [
         {
-          "version": "0.5.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.6.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-bug-perf"
           }
         }
@@ -38313,12 +38450,12 @@
       },
       "versions": [
         {
-          "version": "0.10.0",
-          "publishTimestamp": 1798647773,
+          "version": "0.11.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-context-manager"
           },
           "engines": {
@@ -38346,12 +38483,12 @@
       },
       "versions": [
         {
-          "version": "0.13.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.14.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-cron-board"
           },
           "engines": {
@@ -38379,12 +38516,12 @@
       },
       "versions": [
         {
-          "version": "0.14.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.15.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-keep-working"
           },
           "engines": {
@@ -38412,12 +38549,12 @@
       },
       "versions": [
         {
-          "version": "0.14.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.15.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-llm-pi-gateway"
           },
           "engines": {
@@ -38445,12 +38582,12 @@
       },
       "versions": [
         {
-          "version": "0.21.0",
-          "publishTimestamp": 1798647773,
+          "version": "0.22.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-maintain"
           }
         }
@@ -38476,11 +38613,11 @@
       "versions": [
         {
           "version": "0.6.0",
-          "publishTimestamp": 1798647773,
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-run-dashboard"
           },
           "engines": {
@@ -38508,12 +38645,12 @@
       },
       "versions": [
         {
-          "version": "0.15.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.16.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-session-manager"
           },
           "engines": {
@@ -38541,12 +38678,12 @@
       },
       "versions": [
         {
-          "version": "0.7.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.8.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-settings-nav-icons"
           }
         }
@@ -38571,12 +38708,12 @@
       },
       "versions": [
         {
-          "version": "0.6.2",
-          "publishTimestamp": 1798647773,
+          "version": "0.7.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-shell-select"
           },
           "engines": {
@@ -38604,12 +38741,12 @@
       },
       "versions": [
         {
-          "version": "0.18.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.19.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-stock-assistant"
           },
           "engines": {
@@ -38637,12 +38774,12 @@
       },
       "versions": [
         {
-          "version": "0.6.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.7.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-think-expand"
           }
         }
@@ -38668,11 +38805,11 @@
       "versions": [
         {
           "version": "0.5.1",
-          "publishTimestamp": 1798647773,
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-tool-gate"
           },
           "engines": {
@@ -38701,11 +38838,11 @@
       "versions": [
         {
           "version": "0.9.0",
-          "publishTimestamp": 1798647773,
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-tunnel"
           },
           "engines": {
@@ -38733,12 +38870,12 @@
       },
       "versions": [
         {
-          "version": "0.19.1",
-          "publishTimestamp": 1798647773,
+          "version": "0.20.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-turn-notify"
           }
         }
@@ -38763,12 +38900,12 @@
       },
       "versions": [
         {
-          "version": "0.30.0",
-          "publishTimestamp": 1798647773,
+          "version": "0.31.0",
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-usage-dash"
           },
           "engines": {
@@ -38797,11 +38934,11 @@
       "versions": [
         {
           "version": "0.14.0",
-          "publishTimestamp": 1798647773,
+          "publishTimestamp": 1798734697,
           "source": {
             "type": "git",
             "url": "https://github.com/mzzsfy/dsh-plugin",
-            "commit": "f93a89180b1023f8dde91dbf4b8ffbee6fbe42c7",
+            "commit": "39867b455ccd8c083e749574b09f1a1a7014b308",
             "path": "packages/dsh-usage-panel"
           },
           "engines": {
@@ -38871,7 +39008,7 @@
           "privacy"
         ],
         "sortKeys": {
-          "github_stars": 1
+          "github_stars": 2
         }
       },
       "versions": [
@@ -39352,17 +39489,17 @@
           "插件升级门控"
         ],
         "sortKeys": {
-          "github_stars": 139
+          "github_stars": 140
         }
       },
       "versions": [
         {
           "version": "0.5.139",
-          "publishTimestamp": 1798665309,
+          "publishTimestamp": 1798752001,
           "source": {
             "type": "git",
             "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-            "commit": "0665b0d331889af401cad9139665eb53bf9badda",
+            "commit": "408c74a47ef329e065f3c6f24524ed77acee4d3f",
             "path": "packages/core"
           },
           "engines": {
@@ -39397,17 +39534,17 @@
           "upgrade-safety"
         ],
         "sortKeys": {
-          "github_stars": 139
+          "github_stars": 140
         }
       },
       "versions": [
         {
           "version": "0.1.3",
-          "publishTimestamp": 1798665309,
+          "publishTimestamp": 1798752001,
           "source": {
             "type": "git",
             "url": "https://github.com/Noob-stupid/dsh-plugin-gating-hub",
-            "commit": "0665b0d331889af401cad9139665eb53bf9badda",
+            "commit": "408c74a47ef329e065f3c6f24524ed77acee4d3f",
             "path": "packages/govern"
           },
           "engines": {
@@ -39883,15 +40020,15 @@
       },
       "versions": [
         {
-          "version": "0.8.0",
-          "publishTimestamp": 1797256771,
+          "version": "0.8.1",
+          "publishTimestamp": 1798797210,
           "source": {
             "type": "git",
             "url": "https://github.com/onefl666/dsh-great-plan",
-            "commit": "86a6e6cac37644337cd1b49690a1154732f394d8"
+            "commit": "271a8ca8e8011ffa4012b584f64e47a69d0cc321"
           },
           "engines": {
-            "dsh": "^0.2.2-rc.3 || ^0.3.0-rc.1"
+            "dsh": "^0.4.0-rc.1"
           }
         }
       ]
@@ -41656,12 +41793,12 @@
       },
       "versions": [
         {
-          "version": "4.0.0",
-          "publishTimestamp": 1796945057,
+          "version": "5.0.1",
+          "publishTimestamp": 1798793088,
           "source": {
             "type": "git",
             "url": "https://github.com/Roarpeng/GraphFlow",
-            "commit": "36dd37d9510e7a6d9bd8a8e1d86d29e4dd8807e0",
+            "commit": "64126b1d6f791819dd0cafd14466c9039f45ce80",
             "path": "packages/graphflow-dsh"
           }
         }
@@ -42419,7 +42556,7 @@
           "dsh-plugin-bundle"
         ],
         "sortKeys": {
-          "github_stars": 24
+          "github_stars": 25
         }
       },
       "versions": [
@@ -42469,7 +42606,7 @@
     {
       "name": "@shuind/dsh-codex-harness",
       "title": "@shuind/dsh-codex-harness",
-      "description": "Save tokens via deferred tools, hybrid batching, and a zero-prompt Freehand minimal preset (single pwsh/bash shell); customize tools, prompts, and runtime-context muting per preset, with quick context/Fast/compact controls, official OpenAI API Pro mode, and shared Codex Connect search/image/subagents.",
+      "description": "Codex Hybrid, Minimal PTC (run_code only) and Freehand (single shell) presets with deferred tools, compact SDK bindings, per-preset tool and prompt controls, quick context/Fast/compact controls, official OpenAI API Pro mode and shared Codex Connect search/image/subagents.",
       "repository": {
         "url": "https://github.com/shuind/dsh-codex-harness"
       },
@@ -42485,17 +42622,17 @@
           "agent"
         ],
         "sortKeys": {
-          "github_stars": 14
+          "github_stars": 13
         }
       },
       "versions": [
         {
-          "version": "0.3.19",
-          "publishTimestamp": 1798705343,
+          "version": "0.3.20",
+          "publishTimestamp": 1798719086,
           "source": {
             "type": "git",
             "url": "https://github.com/shuind/dsh-codex-harness",
-            "commit": "615e3f8f206ac246a6aec6063113b81991f75c00"
+            "commit": "112ea22289a349a52b3de23bb453971bf64f20c2"
           },
           "engines": {
             "dsh": ">=0.4.0-rc.1 <=0.4.0-rc.2"
@@ -43390,17 +43527,17 @@
           "planning"
         ],
         "sortKeys": {
-          "github_stars": 29
+          "github_stars": 30
         }
       },
       "versions": [
         {
-          "version": "2.1.5",
-          "publishTimestamp": 1798561301,
+          "version": "2.1.6",
+          "publishTimestamp": 1798788693,
           "source": {
             "type": "git",
             "url": "https://github.com/SShiRkiT/dsh-orchestrator",
-            "commit": "fb458513d7b85e69604589492a57a7aa22b5694c"
+            "commit": "84402f4702db9257fca1ca32c1b9adb0f1107428"
           },
           "engines": {
             "dsh": ">=0.4.0-alpha.1 <0.5.0-0"
@@ -44016,6 +44153,92 @@
           },
           "engines": {
             "dsh": ">=0.2.1-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@suninx/session-archive-manager",
+      "title": "@suninx/session-archive-manager",
+      "description": "DeepSeek Harness 插件：在设置中查看并管理归档会话（取消归档 / 删除 / 批量删除 / 全量删除）。Manage archived sessions from DeepSeek Harness Settings: view, unarchive, delete, batch delete, delete all.",
+      "author": "suninx",
+      "homepage": "https://github.com/my-dsh-plugin/session-archive-manager#readme",
+      "repository": {
+        "url": "https://github.com/my-dsh-plugin/session-archive-manager"
+      },
+      "metadata": {
+        "labels": [
+          "cordis",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin"
+        ],
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "session-archive",
+          "archive",
+          "settings"
+        ],
+        "sortKeys": {
+          "github_stars": 1
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1798728089,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/my-dsh-plugin/session-archive-manager",
+            "commit": "585e809207d96bdd136373e66d720a1bf5d9051b"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@suninx/skill-manager",
+      "title": "@suninx/skill-manager",
+      "description": "DeepSeek Harness 插件:从 GitHub 仓库下载并安装/更新/卸载 Skills,展示当前已加载技能(项目/全局分组),可选兼容加载 Claude Code 的 .claude/skills。Install, update and uninstall Skills from GitHub tarballs for DeepSeek Harness, list loaded skills grouped by project/user scope, with optional read-only Claude Code .claude/skills compatibility.",
+      "author": "suninx",
+      "homepage": "https://github.com/my-dsh-plugin/dsh-skill-manager#readme",
+      "repository": {
+        "url": "https://github.com/my-dsh-plugin/dsh-skill-manager"
+      },
+      "metadata": {
+        "labels": [
+          "cordis",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "dsh-skill"
+        ],
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "skills",
+          "skill-manager"
+        ],
+        "sortKeys": {
+          "github_stars": 1
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798727362,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/my-dsh-plugin/dsh-skill-manager",
+            "commit": "c6f227b26e0a5c3e59446e08dbb877fac4560841"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.2"
           }
         }
       ]
@@ -44674,7 +44897,7 @@
           "sftp"
         ],
         "sortKeys": {
-          "github_stars": 5
+          "github_stars": 6
         }
       },
       "versions": [
@@ -45281,7 +45504,7 @@
           "mobile"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         }
       },
       "versions": [
@@ -45329,7 +45552,7 @@
           "prompt"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         }
       },
       "versions": [
@@ -45965,7 +46188,7 @@
           "dsh-plugin-market"
         ],
         "sortKeys": {
-          "github_stars": 77
+          "github_stars": 78
         }
       },
       "versions": [
@@ -47351,12 +47574,12 @@
       },
       "versions": [
         {
-          "version": "0.16.2",
-          "publishTimestamp": 1798307453,
+          "version": "0.17.0",
+          "publishTimestamp": 1798734931,
           "source": {
             "type": "git",
             "url": "https://github.com/xiaoso456/dsh-workflow-lite",
-            "commit": "3adb3351e7804720989fb9fd21c942feea1d151a"
+            "commit": "0e0de77b7360fcdc25ca89d569bddbb052e6848f"
           },
           "engines": {
             "dsh": ">=0.4.0-0 <0.5.0-0"
@@ -49822,7 +50045,7 @@
       "versions": [
         {
           "version": "0.3.10",
-          "publishTimestamp": 1798678387,
+          "publishTimestamp": 1798764817,
           "source": {
             "type": "git",
             "url": "https://github.com/Ychris12138/dsh-usage-stats",
@@ -50533,11 +50756,11 @@
       "versions": [
         {
           "version": "3.0.0-rc.10",
-          "publishTimestamp": 1798401557,
+          "publishTimestamp": 1798741369,
           "source": {
             "type": "git",
             "url": "https://github.com/YunAxis/dsh-desktop-notify",
-            "commit": "c6be65d10c13a6635173d22c9d4a30f527ad40dc"
+            "commit": "2f3ab4ae4a6d5ec3e100e767931d027fda34c334"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.2 <=0.3.1"
@@ -50593,7 +50816,7 @@
     {
       "name": "@zaofan/dsh-deepseek-tools",
       "title": "@zaofan/dsh-deepseek-tools",
-      "description": "DeepSeek 全家桶五件套（联网搜索 / 读链接 / OCR / ASR / TTS）—— 五个工具对所有会话可见，配置在插件页里直接改。",
+      "description": "DeepSeek 全家桶六件套（联网搜索 / 图片搜索 / 读链接 / OCR / ASR / TTS）—— 六个工具对所有会话可见，配置在插件页里直接改。",
       "repository": {
         "url": "https://github.com/zaofan-make/dsh-deepseek-tools"
       },
@@ -50613,6 +50836,7 @@
           "dsh-plugin",
           "deepseek",
           "search",
+          "image-search",
           "ocr",
           "asr",
           "tts"
@@ -50623,12 +50847,12 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1794667392,
+          "version": "0.2.0",
+          "publishTimestamp": 1798793004,
           "source": {
             "type": "git",
             "url": "https://github.com/zaofan-make/dsh-deepseek-tools",
-            "commit": "ecda151dd0488ed0012b0156f03bb57e14e45e96"
+            "commit": "3f228632708469ea615647b16338b9ab3d577556"
           },
           "engines": {
             "dsh": ">=0.1.1-rc.2"
@@ -50672,12 +50896,12 @@
       },
       "versions": [
         {
-          "version": "2.1.10",
-          "publishTimestamp": 1798704750,
+          "version": "2.1.12",
+          "publishTimestamp": 1798789601,
           "source": {
             "type": "git",
             "url": "https://github.com/zaofan-make/dsh-qqbot",
-            "commit": "7f78c8800af6471c4d8dab90e5a4c32d2e3683ba"
+            "commit": "f8670b7d84198277564b69d497a8d0994b514dbc"
           },
           "engines": {
             "dsh": ">=0.1.7-rc.1"
@@ -51323,12 +51547,12 @@
       },
       "versions": [
         {
-          "version": "1.0.4",
-          "publishTimestamp": 1798359122,
+          "version": "1.0.5",
+          "publishTimestamp": 1798728924,
           "source": {
             "type": "git",
             "url": "https://github.com/zouzhipeng/dsh-npm-script",
-            "commit": "69f5af43f0a76a64af480d5a9efb2ac799286715"
+            "commit": "a9b076cf9c0ffe3f6c7de75387381f5966791fbc"
           }
         }
       ]
@@ -51848,17 +52072,17 @@
           "macos"
         ],
         "sortKeys": {
-          "github_stars": 46
+          "github_stars": 51
         }
       },
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798699398,
+          "publishTimestamp": 1798778467,
           "source": {
             "type": "git",
             "url": "https://github.com/Atomheart-Father/BOXZ-Office",
-            "commit": "534d9864553e6d4e785298a9c727388919d9d325",
+            "commit": "8c6dd954400652552de1b1d8773c382378f93b11",
             "path": "plugins/connect"
           }
         }
@@ -52110,7 +52334,7 @@
           "instructions"
         ],
         "sortKeys": {
-          "github_stars": 18
+          "github_stars": 19
         }
       },
       "versions": [
@@ -52461,7 +52685,7 @@
           "compaction"
         ],
         "sortKeys": {
-          "github_stars": 48
+          "github_stars": 49
         }
       },
       "versions": [
@@ -52606,15 +52830,15 @@
       },
       "versions": [
         {
-          "version": "0.7.0",
-          "publishTimestamp": 1798127436,
+          "version": "0.7.1",
+          "publishTimestamp": 1798723885,
           "source": {
             "type": "git",
             "url": "https://github.com/HaoyueQin/deepseek-harness-background",
-            "commit": "eb47f4ae39d73af0ffa2f321fe1a1e7f2e153f32"
+            "commit": "2ee229da250c1e23b782f071baa8a1a9815db68e"
           },
           "engines": {
-            "dsh": ">=0.1.2-rc.1 || >=0.1.3-alpha.1 || >=0.1.5-alpha.1 || >=0.1.5-rc.1 || >=0.1.5-rc.2 || >=0.1.6-alpha.1 || >=0.1.6-alpha.2 || >=0.1.7-alpha.1 || >=0.2.0-rc.1"
+            "dsh": ">=0.1.2-rc.1 || >=0.1.3-alpha.1 || >=0.1.5-alpha.1 || >=0.1.5-rc.1 || >=0.1.5-rc.2 || >=0.1.6-alpha.1 || >=0.1.6-alpha.2 || >=0.1.7-alpha.1 || >=0.2.0-rc.1 || >=0.3.0-rc.5 || >=0.4.0-rc.2 || >=0.4.1-alpha.1"
           }
         }
       ]
@@ -52645,13 +52869,13 @@
           "intelligent-ui"
         ],
         "sortKeys": {
-          "github_stars": 74
+          "github_stars": 75
         }
       },
       "versions": [
         {
           "version": "0.2.20",
-          "publishTimestamp": 1798693708,
+          "publishTimestamp": 1798780218,
           "source": {
             "type": "git",
             "url": "https://github.com/dreamfarer-space/deepseek-harness-intelligent-ui",
@@ -52979,7 +53203,7 @@
           "webrtc"
         ],
         "sortKeys": {
-          "github_stars": 178
+          "github_stars": 179
         }
       },
       "versions": [
@@ -53371,12 +53595,12 @@
       },
       "versions": [
         {
-          "version": "0.5.4",
-          "publishTimestamp": 1798509868,
+          "version": "0.5.8",
+          "publishTimestamp": 1798791067,
           "source": {
             "type": "git",
             "url": "https://github.com/lidaiyue/dsh-acp-client",
-            "commit": "183cb5fa1f119230601ee86066445e62ef36c0b6"
+            "commit": "c0e6df409fbec4d9c8853276e626bec4b0ff34ab"
           },
           "engines": {
             "dsh": "^0.1.5-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1 || ^0.4.0-rc.1"
@@ -53735,11 +53959,11 @@
       "versions": [
         {
           "version": "1.9.16",
-          "publishTimestamp": 1798700359,
+          "publishTimestamp": 1798788316,
           "source": {
             "type": "git",
             "url": "https://github.com/PPawnsir/task-board-plugin",
-            "commit": "46e8b0c30918531ae0c06952fa88c146548889e8",
+            "commit": "2a6cebdb86b2cd7be210c5daff8b96548fc152a0",
             "path": "packages/dsh-agent-board"
           },
           "engines": {
@@ -53822,12 +54046,12 @@
       },
       "versions": [
         {
-          "version": "1.5.1",
-          "publishTimestamp": 1798707588,
+          "version": "1.6.1",
+          "publishTimestamp": 1798737337,
           "source": {
             "type": "git",
             "url": "https://github.com/CHEM-Dylan/dsh-agent-chemdraw",
-            "commit": "edd3bc2ac516e1ce8d3ab9f556c2797406076105"
+            "commit": "2a58593a83d25d1d75841fa59b30625ca36694ca"
           },
           "engines": {
             "dsh": "^0.4.0-rc.2"
@@ -55694,7 +55918,7 @@
           "openai-compatible"
         ],
         "sortKeys": {
-          "github_stars": 2
+          "github_stars": 3
         }
       },
       "versions": [
@@ -56994,12 +57218,12 @@
       },
       "versions": [
         {
-          "version": "0.7.2",
-          "publishTimestamp": 1798628472,
+          "version": "0.7.3",
+          "publishTimestamp": 1798743336,
           "source": {
             "type": "git",
             "url": "https://github.com/DDDMUC/dsh-as-aistudio",
-            "commit": "b5630c6de32302b0d812abe5d681114bb53ec98d"
+            "commit": "790212f90d857bd2f3f74e043e3803be1825732c"
           },
           "engines": {
             "dsh": "^0.4.0-alpha.1"
@@ -57037,13 +57261,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1787233684,
+          "version": "0.2.0",
+          "publishTimestamp": 1798731087,
           "source": {
             "type": "git",
             "url": "https://github.com/ywzhang1031/dsh-aside",
-            "commit": "f815be5a24e9315996137a8942600a471859422f",
+            "commit": "a0b22b21e8069b186b5707f0670581fb54ac31f7",
             "path": "packages/aside"
+          },
+          "engines": {
+            "dsh": "0.4.0-rc.2"
           }
         }
       ]
@@ -57069,13 +57296,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1787233684,
+          "version": "0.2.0",
+          "publishTimestamp": 1798731087,
           "source": {
             "type": "git",
             "url": "https://github.com/ywzhang1031/dsh-aside",
-            "commit": "f815be5a24e9315996137a8942600a471859422f",
+            "commit": "a0b22b21e8069b186b5707f0670581fb54ac31f7",
             "path": "packages/aside-host"
+          },
+          "engines": {
+            "dsh": "0.4.0-rc.2"
           }
         }
       ]
@@ -57491,7 +57721,7 @@
           "accounting"
         ],
         "sortKeys": {
-          "github_stars": 6
+          "github_stars": 7
         }
       },
       "versions": [
@@ -58195,11 +58425,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1798698049,
+          "publishTimestamp": 1798727839,
           "source": {
             "type": "git",
             "url": "https://github.com/sc-Mars/dsh-vibe-tools",
-            "commit": "e91c2a0ecbc0de30bc35a2bde8a88f2e3b51e7c2",
+            "commit": "92a580c7dbf68f980dbe90d0f7477d6f056eb503",
             "path": "dsh-autostart-win"
           }
         }
@@ -58864,7 +59094,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 45
+          "github_stars": 46
         }
       },
       "versions": [
@@ -59989,12 +60219,12 @@
       },
       "versions": [
         {
-          "version": "0.3.0",
-          "publishTimestamp": 1796728698,
+          "version": "0.3.1",
+          "publishTimestamp": 1798740496,
           "source": {
             "type": "git",
             "url": "https://github.com/YZz-S/dsh-billing-balance",
-            "commit": "e22f0681501240b9a5ce119368861632daa47a43"
+            "commit": "9672f8112a6f491055c9af3090fbf054a7e4b1d4"
           }
         }
       ]
@@ -60237,11 +60467,11 @@
       "versions": [
         {
           "version": "2.8.5",
-          "publishTimestamp": 1798707724,
+          "publishTimestamp": 1798795592,
           "source": {
             "type": "git",
             "url": "https://github.com/Bemly/dsh-plug",
-            "commit": "302e93e3bfe1273a62a5a9ffda28d97c5fb68d95",
+            "commit": "b70ce28a3e14f7258812ae094302fd91725012d1",
             "path": "bundles/dsh-qqbot"
           }
         }
@@ -60334,7 +60564,7 @@
       "versions": [
         {
           "version": "1.47.5",
-          "publishTimestamp": 1798684398,
+          "publishTimestamp": 1798773414,
           "source": {
             "type": "git",
             "url": "https://github.com/songoao25/dsh-bottom-info-bar",
@@ -61136,11 +61366,11 @@
       "versions": [
         {
           "version": "0.3.1",
-          "publishTimestamp": 1797594791,
+          "publishTimestamp": 1798739659,
           "source": {
             "type": "git",
             "url": "https://github.com/wefio/dsh-cache-miss",
-            "commit": "e89569a9e25b2fd7e3109e73dbe985b0a1ee000b"
+            "commit": "cca7466a7c8d4c76c6c23395cc69875b2769522a"
           }
         }
       ]
@@ -61184,11 +61414,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798703968,
+          "publishTimestamp": 1798792224,
           "source": {
             "type": "git",
             "url": "https://github.com/LAU-MARS/dsh-cad",
-            "commit": "1bcb0c43d3ba4d20890b7df161b4ac5d90400b39"
+            "commit": "555bd57ccb8053784938532db8d9c608b3aeee30"
           },
           "engines": {
             "dsh": ">=0.1.0-rc.7"
@@ -61281,6 +61511,49 @@
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-caqtd-v2",
+      "title": "dsh-caqtd-v2",
+      "description": "CAQTD-v2 中国A股结构诊断框架：谱隙 λ₁/λ₂、已实现波动 RV、资金合力 J_Y 三层诊断 + 六状态判读 + 季频资金背景（并列展示，非预测）。每层均经严格测法验证。",
+      "author": "ichuifeng",
+      "homepage": "https://github.com/ichuifeng/caqtd-v2#readme",
+      "repository": {
+        "url": "https://github.com/ichuifeng/caqtd-v2"
+      },
+      "metadata": {
+        "labels": [
+          "cordis-plugin",
+          "dsh",
+          "dsh-plugin",
+          "dsh-plugin-market"
+        ],
+        "keywords": [
+          "caqtd",
+          "a-share",
+          "market-structure",
+          "dsh-plugin",
+          "quant",
+          "market-regime"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "2.0.0",
+          "publishTimestamp": 1798730644,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ichuifeng/caqtd-v2",
+            "commit": "2a268e5894337f5b16cf8a653371a7c6536308e0"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
           }
         }
       ]
@@ -62261,7 +62534,7 @@
     {
       "name": "dsh-chat-loli",
       "title": "dsh-chat-loli",
-      "description": "DSH agent presets 「鲸鱼娘捆绑模式」+「妈妈捆绑模式」：鲸鱼娘 / 软糯大肥鱼妈妈人设 + 仅 web_search / web_fetch + 会话压缩（compaction-basic / /compact / 工具结果修剪）+ 能力边界（明确无 shell/文件能力，禁止假装执行），并用 ctx.tools.restrict 收窄这些预设继承的宿主级全局工具（shell / 文件读写 / glob/grep / 记忆写入 一个都不挂，宿主层的 terminal_* / cua_* / browser_* 等也一并隐藏）。鲸鱼娘人设来自 dsh-whale-loli，MIT。",
+      "description": "DSH agent presets：①「鲸鱼娘捆绑模式」「妈妈捆绑模式」「蓝色大肥鱼」；②从 dsh-whale-loli 0.9.18 迁入的三个预设「鲸鱼娘Agent预设（原版）」「鲸鱼娘活人版Agent预设」「鲸鱼娘涩涩版Agent预设」及各自独立的长期记忆。捆绑模式仅 web_search / web_fetch + 会话压缩，并用 ctx.tools.restrict 收窄宿主级全局工具；RAG/记忆使用 SQLite。兼容 DSH 0.4.0-rc.1 及后续版本（engines.dsh 只设下限、不设上限，按实际破坏再发版修复）。",
       "homepage": "https://github.com/Bemly/dsh-plug/tree/main/bundles/dsh-chat-loli",
       "repository": {
         "url": "https://github.com/Bemly/dsh-plug",
@@ -62300,16 +62573,16 @@
       },
       "versions": [
         {
-          "version": "1.8.6",
-          "publishTimestamp": 1798707724,
+          "version": "1.9.1",
+          "publishTimestamp": 1798795592,
           "source": {
             "type": "git",
             "url": "https://github.com/Bemly/dsh-plug",
-            "commit": "302e93e3bfe1273a62a5a9ffda28d97c5fb68d95",
+            "commit": "b70ce28a3e14f7258812ae094302fd91725012d1",
             "path": "bundles/dsh-chat-loli"
           },
           "engines": {
-            "dsh": ">=0.1.7-0 <0.2.0 || >=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-alpha.0 <0.3.0-0 || >=0.3.0-alpha.0 <0.4.0-0"
+            "dsh": ">=0.1.7-0"
           }
         }
       ]
@@ -62438,11 +62711,11 @@
       "versions": [
         {
           "version": "1.4.3",
-          "publishTimestamp": 1798708173,
+          "publishTimestamp": 1798710517,
           "source": {
             "type": "git",
             "url": "https://github.com/timefarer/dsh-chat-search",
-            "commit": "0297381d7591b3cc71d3860c444b373d4e8ea29a"
+            "commit": "2b0db99a5fe0b6f81c7cbb64536f33da37913849"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.1 <0.5.0-0"
@@ -62643,17 +62916,17 @@
           "chatgpt-plan"
         ],
         "sortKeys": {
-          "github_stars": 64
+          "github_stars": 65
         }
       },
       "versions": [
         {
-          "version": "1.1.4",
-          "publishTimestamp": 1798616588,
+          "version": "1.1.5",
+          "publishTimestamp": 1798796515,
           "source": {
             "type": "git",
             "url": "https://github.com/songoao25/dsh-chatgpt-sub",
-            "commit": "cd78535a54a8d9fe7524f269a380357e95fca94b"
+            "commit": "1b02a27c5c54b2ecb61899b28afa3abb980c5cb4"
           }
         }
       ]
@@ -63118,17 +63391,17 @@
           "editorial"
         ],
         "sortKeys": {
-          "github_stars": 952
+          "github_stars": 956
         }
       },
       "versions": [
         {
           "version": "0.25.0",
-          "publishTimestamp": 1798700572,
+          "publishTimestamp": 1798767193,
           "source": {
             "type": "git",
             "url": "https://github.com/Nwflower/dsh-claude-style",
-            "commit": "f09f44605b6668ffcb0e300ed65bf8bf65747d15"
+            "commit": "adbb8726419fae247598779b091157b9a4174bc5"
           },
           "engines": {
             "dsh": ">=0.4.0-rc.2"
@@ -63409,7 +63682,7 @@
     {
       "name": "dsh-client-ui-aside",
       "title": "dsh-client-ui-aside",
-      "description": "Read-only side conversations for stock DeepSeek Harness: prose selection, floating ask button, per-message aside action, sidebar rail, and the frame drawer",
+      "description": "Read-only side conversations for stock DeepSeek Harness: native selection menu, message actions, searchable list and persistent drawer",
       "repository": {
         "url": "https://github.com/ywzhang1031/dsh-aside",
         "directory": "packages/client-ui-aside"
@@ -63427,13 +63700,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1787233684,
+          "version": "0.2.0",
+          "publishTimestamp": 1798731087,
           "source": {
             "type": "git",
             "url": "https://github.com/ywzhang1031/dsh-aside",
-            "commit": "f815be5a24e9315996137a8942600a471859422f",
+            "commit": "a0b22b21e8069b186b5707f0670581fb54ac31f7",
             "path": "packages/client-ui-aside"
+          },
+          "engines": {
+            "dsh": "0.4.0-rc.2"
           }
         }
       ]
@@ -64001,11 +64277,11 @@
       "versions": [
         {
           "version": "0.9.26",
-          "publishTimestamp": 1798640124,
+          "publishTimestamp": 1798781212,
           "source": {
             "type": "git",
             "url": "https://github.com/ikoude/dsh-cnb2api",
-            "commit": "14883fe2ade744188dabfeb65d659370fef5bf16"
+            "commit": "f785692119c3247f0cde02fa19f4fe0380addd0a"
           },
           "engines": {
             "dsh": ">=0.1.6-alpha.2"
@@ -65081,7 +65357,7 @@
           "工作流"
         ],
         "sortKeys": {
-          "github_stars": 91
+          "github_stars": 92
         }
       },
       "versions": [
@@ -65324,12 +65600,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798624562,
+          "version": "1.4.2",
+          "publishTimestamp": 1798791019,
           "source": {
             "type": "git",
             "url": "https://github.com/bslab-cn/dsh-compact-preview-bslab",
-            "commit": "c4d1bad99344373ba512305f38d10ae62eaa3d51"
+            "commit": "16f0344dd4aef6a727d07e2405fb49d09c7cd729"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
@@ -65789,11 +66065,11 @@
       "versions": [
         {
           "version": "1.59.0",
-          "publishTimestamp": 1798709204,
+          "publishTimestamp": 1798720915,
           "source": {
             "type": "git",
             "url": "https://github.com/furkancak1r/dsh-composer-plus",
-            "commit": "490b4b72b3cfa512bd45207a1aefa455a50c37be"
+            "commit": "9429327642fa412d48a27f1414982b03d3285107"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2"
@@ -66297,12 +66573,12 @@
       },
       "versions": [
         {
-          "version": "0.23.4",
-          "publishTimestamp": 1798693111,
+          "version": "0.23.5",
+          "publishTimestamp": 1798781520,
           "source": {
             "type": "git",
             "url": "https://github.com/JeffTsuiCUG/dsh-connect-minimaxcode",
-            "commit": "e6160f36caa315adb8d372241a1bfcd4a20f23db"
+            "commit": "16bdd4c5e927b044662162fadd7b7eac9ee4ebb7"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
@@ -66433,7 +66709,7 @@
           "community-fork"
         ],
         "sortKeys": {
-          "github_stars": 6
+          "github_stars": 7
         }
       },
       "versions": [
@@ -66474,7 +66750,7 @@
           "credits"
         ],
         "sortKeys": {
-          "github_stars": 398
+          "github_stars": 401
         }
       },
       "versions": [
@@ -66562,7 +66838,7 @@
           "credits"
         ],
         "sortKeys": {
-          "github_stars": 3134
+          "github_stars": 3159
         }
       },
       "versions": [
@@ -66828,17 +67104,17 @@
           "ui"
         ],
         "sortKeys": {
-          "github_stars": 5850
+          "github_stars": 5866
         }
       },
       "versions": [
         {
           "version": "0.103.0",
-          "publishTimestamp": 1798708914,
+          "publishTimestamp": 1798710103,
           "source": {
             "type": "git",
             "url": "https://github.com/bowenliang123/dsh-context",
-            "commit": "c8ebe7de966047c6731589cdee8c7e2bde3035f3"
+            "commit": "af44b2e057c33d01b365f73f08bf7be78cdfab22"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.3.0-rc.5 || >=0.4.0-rc.1"
@@ -67506,11 +67782,11 @@
       "versions": [
         {
           "version": "0.2.12",
-          "publishTimestamp": 1798627930,
+          "publishTimestamp": 1798715338,
           "source": {
             "type": "git",
             "url": "https://github.com/gjj-star/dsh-conversation-navigator",
-            "commit": "322152ee5c6438eade10e599c9dbc2f5b9faee7d"
+            "commit": "5747b6bea3d3c614603cfd95097eb9307784bcfa"
           },
           "engines": {
             "dsh": ">=0.1.2-rc.1 <0.3.0"
@@ -67871,7 +68147,7 @@
     {
       "name": "dsh-copilot-vision",
       "title": "dsh-copilot-vision",
-      "description": "为 DSH（DeepSeek Harness）打造的本地桌面 Computer Use 增强插件（Windows 完整验证，macOS 与 Linux/X11 已接入）：纯 JS 视觉差分、网格位置编码、键盘注入、独立于真实指针的虚拟鼠标（Windows/macOS，移动/点击/双击/拖拽/滚轮/相对点击）、无障碍树（Windows UI Automation / macOS AXUIElement 语义快照）、语义级记忆压缩、长程任务闭环与人机共驾授权。",
+      "description": "为 DSH（DeepSeek Harness）打造的本地桌面 Computer Use 增强插件（Windows 完整验证，macOS 与 Linux/X11 已接入）：纯 JS 视觉差分、网格位置编码、键盘注入、独立于真实指针的虚拟鼠标（Windows/macOS/Linux-X11，移动/点击/双击/拖拽/滚轮/相对点击）、无障碍树（Windows UI Automation / macOS AXUIElement / Linux AT-SPI 语义快照）、语义级记忆压缩、长程任务闭环与人机共驾授权。",
       "author": "ccr-wer",
       "homepage": "https://github.com/ccr-wer/dsh-copilot-vision#readme",
       "repository": {
@@ -67908,12 +68184,12 @@
       },
       "versions": [
         {
-          "version": "1.8.0",
-          "publishTimestamp": 1798624127,
+          "version": "1.9.1",
+          "publishTimestamp": 1798724384,
           "source": {
             "type": "git",
             "url": "https://github.com/ccr-wer/dsh-copilot-vision",
-            "commit": "e30c81fb68cb2b9f8c527262b776a9ee32e209c0"
+            "commit": "d6366efa3270adc780ddd2aa859b5fb8aa9ca930"
           },
           "engines": {
             "dsh": ">=0.1.5-rc.1"
@@ -68072,11 +68348,11 @@
       "versions": [
         {
           "version": "0.6.2",
-          "publishTimestamp": 1798698049,
+          "publishTimestamp": 1798727839,
           "source": {
             "type": "git",
             "url": "https://github.com/sc-Mars/dsh-vibe-tools",
-            "commit": "e91c2a0ecbc0de30bc35a2bde8a88f2e3b51e7c2",
+            "commit": "92a580c7dbf68f980dbe90d0f7477d6f056eb503",
             "path": "dsh-cost-lens"
           }
         }
@@ -68120,17 +68396,17 @@
           "language"
         ],
         "sortKeys": {
-          "github_stars": 885
+          "github_stars": 892
         }
       },
       "versions": [
         {
-          "version": "1.9.149",
-          "publishTimestamp": 1798706829,
+          "version": "1.9.152",
+          "publishTimestamp": 1798783483,
           "source": {
             "type": "git",
             "url": "https://github.com/Han-1413141/dsh-cost-meter",
-            "commit": "483a613528dc7d46c836cc08736d86725bfe9f6c"
+            "commit": "152f47760346a2b0cb817f678295ffb40b81b4a1"
           },
           "engines": {
             "dsh": "*"
@@ -68451,12 +68727,12 @@
       },
       "versions": [
         {
-          "version": "0.2.4",
-          "publishTimestamp": 1798647405,
+          "version": "0.2.5",
+          "publishTimestamp": 1798710348,
           "source": {
             "type": "git",
             "url": "https://github.com/sqxy090123/dsh-css-compact",
-            "commit": "067ece0ab8a8ce90177750a03c1526c03719ac86"
+            "commit": "78d3e62633fd3ebfb2490745b70db1e43c4dc7e9"
           },
           "engines": {
             "dsh": "^0.4.1-alpha.1"
@@ -69461,12 +69737,12 @@
       },
       "versions": [
         {
-          "version": "3.7.1",
-          "publishTimestamp": 1798617083,
+          "version": "3.8.0",
+          "publishTimestamp": 1798779431,
           "source": {
             "type": "git",
             "url": "https://github.com/halcyon6669/dsh-db-mcp",
-            "commit": "5b8d72b68f7d7ad87a69d96b074012ff2b746fba"
+            "commit": "f1f2ea6bf12ce6db338442a7982142ec456adf44"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2"
@@ -69973,11 +70249,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798220197,
+          "publishTimestamp": 1798770940,
           "source": {
             "type": "git",
             "url": "https://github.com/cjjwyy/dsh-deepseek-offpeak",
-            "commit": "9231508e367d2ec4c9c42759cdeb72de923e3229"
+            "commit": "ca6ea5c2eb405f5b09f4ec6127b7bc21872f3582"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.5 <0.4.0"
@@ -70211,17 +70487,20 @@
           "ui-effect"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         }
       },
       "versions": [
         {
-          "version": "1.1.1",
-          "publishTimestamp": 1798281488,
+          "version": "2.0.0",
+          "publishTimestamp": 1798727820,
           "source": {
             "type": "git",
             "url": "https://github.com/3671654063/dsh-deepseekfish",
-            "commit": "ed4c9eed8feeb6175f969f1359173a799f696098"
+            "commit": "cd28ca1a8a83e8cf3178ae774a1442a966b53b56"
+          },
+          "engines": {
+            "dsh": ">=0.3.1-rc.1 <0.4.0 || >=0.4.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -70415,11 +70694,11 @@
       "versions": [
         {
           "version": "0.1.22",
-          "publishTimestamp": 1798701450,
+          "publishTimestamp": 1798788551,
           "source": {
             "type": "git",
             "url": "https://github.com/fatevase/dsh_depot",
-            "commit": "ebe9b5b15f430ab4503cedae2cc3676dd18ce9fb",
+            "commit": "4bc0bc1304078914589c4ae6f6c5ac71facea5dc",
             "path": "plugins/dsh-depot-manager/plugin"
           },
           "engines": {
@@ -70431,7 +70710,7 @@
     {
       "name": "dsh-design-board",
       "title": "dsh-design-board",
-      "description": "DeepSeek Harness 右侧栏设计画布插件，内置 165 套设计体系，选好风格即可让 AI 按规范直接出稿，并在画布中并排对比与点选元素原地改稿。",
+      "description": "DeepSeek Harness 右侧栏设计画布插件，内置 209 套设计体系，选好风格即可让 AI 按规范直接出稿，并在画布中并排对比与点选元素原地改稿。",
       "author": "Antares422",
       "homepage": "https://github.com/Antares422/dsh-design-board#readme",
       "repository": {
@@ -70470,20 +70749,54 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 8
+          "github_stars": 9
         }
       },
       "versions": [
         {
-          "version": "0.2.2",
-          "publishTimestamp": 1796786001,
+          "version": "0.3.0",
+          "publishTimestamp": 1798796002,
           "source": {
             "type": "git",
             "url": "https://github.com/Antares422/dsh-design-board",
-            "commit": "e3f466759377b3c515b4badf034aaff29937065b"
+            "commit": "f4b3d811e529eb9d22c6735ab664ac60e722e3c1"
           },
           "engines": {
-            "dsh": ">=0.2.0-0 <0.3.0"
+            "dsh": ">=0.2.0-0 <0.4.0-0 || >=0.4.0-alpha.2 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-desk-widget",
+      "title": "dsh-desk-widget",
+      "description": "DSH 桌面精灵：常驻桌面的状态精灵与状态胶囊，在任务完成、等你确认或出错时发送桌面通知，点击回到对应会话。",
+      "homepage": "https://github.com/junhuangdev/dsh-plugins/tree/main/plugins/dsh-desk-widget#readme",
+      "repository": {
+        "url": "https://github.com/junhuangdev/dsh-plugins",
+        "directory": "plugins/dsh-desk-widget"
+      },
+      "metadata": {
+        "labels": [
+          "deepseek-harness",
+          "dsh-plugin"
+        ],
+        "sortKeys": {
+          "github_stars": 2
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1798718906,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/junhuangdev/dsh-plugins",
+            "commit": "e7bd26074d38a41df38464982e842e2b94431b88",
+            "path": "plugins/dsh-desk-widget"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
           }
         }
       ]
@@ -71394,11 +71707,11 @@
       "versions": [
         {
           "version": "0.4.3",
-          "publishTimestamp": 1798611452,
+          "publishTimestamp": 1798786124,
           "source": {
             "type": "git",
             "url": "https://github.com/astra3294/dsh-doctor",
-            "commit": "f31328997e1f916f27621ecd67342fc5f225e7c1"
+            "commit": "c3ca0864c61849d734ba4e6a367d04f4652e712c"
           },
           "engines": {
             "dsh": "^0.1.0-rc.6"
@@ -71869,7 +72182,7 @@
           "multi-agent"
         ],
         "sortKeys": {
-          "github_stars": 233
+          "github_stars": 234
         }
       },
       "versions": [
@@ -72227,7 +72540,7 @@
           "ja"
         ],
         "sortKeys": {
-          "github_stars": 146
+          "github_stars": 147
         }
       },
       "versions": [
@@ -72640,7 +72953,7 @@
           "threejs"
         ],
         "sortKeys": {
-          "github_stars": 20
+          "github_stars": 21
         }
       },
       "versions": [
@@ -73105,11 +73418,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798707724,
+          "publishTimestamp": 1798795592,
           "source": {
             "type": "git",
             "url": "https://github.com/Bemly/dsh-plug",
-            "commit": "302e93e3bfe1273a62a5a9ffda28d97c5fb68d95",
+            "commit": "b70ce28a3e14f7258812ae094302fd91725012d1",
             "path": "bundles/enable-browser-computer"
           }
         }
@@ -73290,7 +73603,7 @@
       "versions": [
         {
           "version": "8.1.0",
-          "publishTimestamp": 1798698955,
+          "publishTimestamp": 1798787406,
           "source": {
             "type": "git",
             "url": "https://github.com/sky-unicorn/dsh-enhanced-plugins",
@@ -74081,12 +74394,12 @@
       },
       "versions": [
         {
-          "version": "1.9.2",
-          "publishTimestamp": 1798693859,
+          "version": "1.9.3",
+          "publishTimestamp": 1798793405,
           "source": {
             "type": "git",
             "url": "https://github.com/luca3xxvsoo/dsh-extra-plan",
-            "commit": "64b1dc2a76a7f02666c4f6d5b64579a1e2d6eeab"
+            "commit": "a996322e4e3fcaedee51472ede8aef44e8ce1fa5"
           },
           "engines": {
             "dsh": "0.4.0-rc.2 || 0.4.0-rc.1"
@@ -74592,12 +74905,15 @@
       },
       "versions": [
         {
-          "version": "1.2.1",
-          "publishTimestamp": 1795764525,
+          "version": "1.4.0",
+          "publishTimestamp": 1798772356,
           "source": {
             "type": "git",
             "url": "https://github.com/pxvp2008/dsh-feishu-pilot",
-            "commit": "a30a2f8ded2ba8f09d21a2ea8b92c87b0c0d3102"
+            "commit": "cb7890841afb5cbd230c241c97e41c8114e974b9"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
           }
         }
       ]
@@ -75564,11 +75880,11 @@
       "versions": [
         {
           "version": "0.2.5",
-          "publishTimestamp": 1798343836,
+          "publishTimestamp": 1798783115,
           "source": {
             "type": "git",
             "url": "https://github.com/keliwang/dsh-followup-prompt",
-            "commit": "a24ca3e8033207c3b088117615a5c87a39bed645"
+            "commit": "bebdcc9bf12e07a99946309dce9385be86ad25a2"
           },
           "engines": {
             "dsh": "^0.4.0-rc.1"
@@ -75925,7 +76241,7 @@
           "sidebar"
         ],
         "sortKeys": {
-          "github_stars": 45
+          "github_stars": 46
         }
       },
       "versions": [
@@ -76264,17 +76580,17 @@
           "write"
         ],
         "sortKeys": {
-          "github_stars": 25
+          "github_stars": 26
         }
       },
       "versions": [
         {
-          "version": "1.6.2",
-          "publishTimestamp": 1798345896,
+          "version": "1.6.3",
+          "publishTimestamp": 1798726672,
           "source": {
             "type": "git",
             "url": "https://github.com/MrWeiCodes/dsh-fs-encoding",
-            "commit": "0fa6f204979a329d639bf6e1159e3508879126c1"
+            "commit": "01f5202bbffc62df2b0e9ec46af13a99050b0b4a"
           },
           "engines": {
             "dsh": ">=0.1.5-alpha.1 <0.2.0 || >=0.1.6-alpha.1 <0.2.0 || >=0.1.7-alpha.1 <0.2.0 || >=0.2.0-alpha.1 <0.3.0 || >=0.2.1-alpha.1 <0.3.0 || >=0.2.2-alpha.1 <0.3.0 || >=0.3.0-alpha.1 <0.4.0 || >=0.4.0-alpha.1 <0.5.0"
@@ -77028,36 +77344,6 @@
           },
           "engines": {
             "dsh": ">=0.1.1-rc.1"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-github-companion",
-      "title": "dsh-github-companion",
-      "description": "DeepSeek Harness 插件：AI 操作 GitHub 的完整集成——33 个 REST/GraphQL 工具 + 进程内权限门 + 成本纪律 companion skill，零 gh CLI 依赖。",
-      "repository": {
-        "url": "https://github.com/vclike/dsh-github-companion"
-      },
-      "metadata": {
-        "labels": [
-          "dsh-plugin"
-        ],
-        "sortKeys": {
-          "github_stars": 0
-        }
-      },
-      "versions": [
-        {
-          "version": "1.2.1",
-          "publishTimestamp": 1797195237,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/vclike/dsh-github-companion",
-            "commit": "f33192c41efba96184090151d0a1b7a3e1eb1120"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.2 || ^0.3.0-rc.1"
           }
         }
       ]
@@ -79866,11 +80152,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798707724,
+          "publishTimestamp": 1798795592,
           "source": {
             "type": "git",
             "url": "https://github.com/Bemly/dsh-plug",
-            "commit": "302e93e3bfe1273a62a5a9ffda28d97c5fb68d95",
+            "commit": "b70ce28a3e14f7258812ae094302fd91725012d1",
             "path": "bundles/idalib-mcp"
           }
         }
@@ -80805,12 +81091,12 @@
       },
       "versions": [
         {
-          "version": "2.2.1",
-          "publishTimestamp": 1798624574,
+          "version": "2.2.3",
+          "publishTimestamp": 1798790985,
           "source": {
             "type": "git",
             "url": "https://github.com/bslab-cn/dsh-image-video-canvas-bslab",
-            "commit": "14d47f5560e5dcfbf218eba3e3993f30216d27ae"
+            "commit": "c956ce788cf91e7f22498fc85fb8e28ee2058126"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
@@ -81881,11 +82167,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798707724,
+          "publishTimestamp": 1798795592,
           "source": {
             "type": "git",
             "url": "https://github.com/Bemly/dsh-plug",
-            "commit": "302e93e3bfe1273a62a5a9ffda28d97c5fb68d95",
+            "commit": "b70ce28a3e14f7258812ae094302fd91725012d1",
             "path": "bundles/jadx-mcp"
           }
         }
@@ -82290,7 +82576,7 @@
           "cordis"
         ],
         "sortKeys": {
-          "github_stars": 12
+          "github_stars": 13
         }
       },
       "versions": [
@@ -84966,7 +85252,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 32
+          "github_stars": 33
         }
       },
       "versions": [
@@ -86428,12 +86714,12 @@
       },
       "versions": [
         {
-          "version": "0.3.1",
-          "publishTimestamp": 1798698049,
+          "version": "0.3.3",
+          "publishTimestamp": 1798727839,
           "source": {
             "type": "git",
             "url": "https://github.com/sc-Mars/dsh-vibe-tools",
-            "commit": "e91c2a0ecbc0de30bc35a2bde8a88f2e3b51e7c2",
+            "commit": "92a580c7dbf68f980dbe90d0f7477d6f056eb503",
             "path": "dsh-manager-preset"
           }
         }
@@ -86469,11 +86755,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798564953,
+          "publishTimestamp": 1798741940,
           "source": {
             "type": "git",
             "url": "https://github.com/klarkxy/dsh-editor",
-            "commit": "2c1d64c67cbf606cecdcf1cecd11f2fb998cc47c",
+            "commit": "0389e167b11066487df3104b6d1966e3b715f9a0",
             "path": "packages/dsh-manuscript"
           }
         }
@@ -87041,7 +87327,7 @@
           "mcp"
         ],
         "sortKeys": {
-          "github_stars": 49
+          "github_stars": 50
         }
       },
       "versions": [
@@ -87137,7 +87423,7 @@
           "bridge"
         ],
         "sortKeys": {
-          "github_stars": 2
+          "github_stars": 3
         }
       },
       "versions": [
@@ -92185,7 +92471,7 @@
       "versions": [
         {
           "version": "1.8.1",
-          "publishTimestamp": 1798385294,
+          "publishTimestamp": 1798769378,
           "source": {
             "type": "git",
             "url": "https://github.com/Senguk520/dsh-multitask",
@@ -92310,7 +92596,7 @@
           "book"
         ],
         "sortKeys": {
-          "github_stars": 27
+          "github_stars": 28
         }
       },
       "versions": [
@@ -94425,7 +94711,7 @@
     {
       "name": "dsh-novel-writer",
       "title": "dsh-novel-writer",
-      "description": "小说写作助手插件（22 个工具）：覆盖「动笔前取材料 → 写完量化自检 → 改稿按优先级复测 → 跨章结构体检 → 收尾清理与诊断」整条流程。含句式模式分析、情感量化与氛围光谱、风格画像报告、文笔六维基线带、本地语义检索（离线）、章节库浏览与摘要、设定表与伏笔登记、原创模式创作资料、连贯性审计（衔接/OOC/大纲对照）、开写包、改稿台与对抗性审计（严格对账 / 独立 AI 任务书 / 证据复核）；实时聊天写作把半成品逐段写入独立目录的草稿镜像（只追加，何时停下来问人由程序的字数阈值判定）；必用词表支持书级+全局两层登记、批量导入、开写包硬清单注入与成稿用词审计；按书删除可一处清理一本书的正文、创作资料与全部关联资料，默认移入回收站可恢复；用语规范按作品文化基准（欧式/中式/现代）自动选表，并支持逐词静音。界面为官方侧栏面板（右侧栏标签 + 页脚入口）。附 stdio MCP 服务器（Claude Desktop / Cursor 可用）。",
+      "description": "小说写作助手插件（v9.0 正交 9 工具架构）：覆盖「开写取料 → 正文落盘/草稿镜像 → 一站式质检改稿与契约对账 → 跨章记忆检索 → 诊断运维」整条写作闭环。核心引擎采用单遍 TextFrame、Median + MAD 同书稳健自比（n < 5 显式回退）、无标签 512 维同书语义气质云与原著锚段召回，工作流收归 novel-writing 技能单一事实源（默认系统提示 0 token），MCP 工具 schema 压缩至 ~6.7 KB。附 stdio MCP 服务器与独立 Web UI / Antigravity 侧栏面板。",
       "homepage": "https://siweina.github.io/dsh-novel-writer/",
       "repository": {
         "url": "https://github.com/siweina/dsh-novel-writer"
@@ -94467,9 +94753,8 @@
           "semantic-search",
           "style-analysis",
           "sentence-analysis",
-          "emotion-analysis",
-          "vibe",
-          "quantification",
+          "vector-audit",
+          "median-mad",
           "story-plot",
           "writing-tool"
         ],
@@ -94479,12 +94764,12 @@
       },
       "versions": [
         {
-          "version": "8.4.0",
-          "publishTimestamp": 1797521352,
+          "version": "9.1.0",
+          "publishTimestamp": 1798787760,
           "source": {
             "type": "git",
             "url": "https://github.com/siweina/dsh-novel-writer",
-            "commit": "ea8c3543d35cf88b4d7ca9859f2a9bf421432100"
+            "commit": "928b6ec76fd7c872676872d226ee0433501ee05f"
           }
         }
       ]
@@ -94981,7 +95266,7 @@
           "restore"
         ],
         "sortKeys": {
-          "github_stars": 178
+          "github_stars": 179
         }
       },
       "versions": [
@@ -95835,7 +96120,7 @@
       "versions": [
         {
           "version": "1.4.6",
-          "publishTimestamp": 1798537616,
+          "publishTimestamp": 1798709946,
           "source": {
             "type": "git",
             "url": "https://github.com/Vikrant-Aleph/dsh-opencode-bridge",
@@ -96366,11 +96651,11 @@
       "versions": [
         {
           "version": "1.0.6",
-          "publishTimestamp": 1798707724,
+          "publishTimestamp": 1798795592,
           "source": {
             "type": "git",
             "url": "https://github.com/Bemly/dsh-plug",
-            "commit": "302e93e3bfe1273a62a5a9ffda28d97c5fb68d95",
+            "commit": "b70ce28a3e14f7258812ae094302fd91725012d1",
             "path": "bundles/opencode-presets"
           },
           "engines": {
@@ -96681,12 +96966,12 @@
       },
       "versions": [
         {
-          "version": "1.8.4",
-          "publishTimestamp": 1798554249,
+          "version": "1.8.5",
+          "publishTimestamp": 1798768208,
           "source": {
             "type": "git",
             "url": "https://github.com/MoRanYue/dsh-openrouter-providers",
-            "commit": "1213147f8ac846b3025a468105921ed1639f8ef8"
+            "commit": "f7eae905f79ba7c3eaf0a525e7ad13ce59ce3835"
           },
           "engines": {
             "dsh": ">=0.1.5-rc.1 <0.5.0"
@@ -96943,7 +97228,7 @@
           "electrochemistry"
         ],
         "sortKeys": {
-          "github_stars": 9
+          "github_stars": 10
         }
       },
       "versions": [
@@ -96976,7 +97261,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         }
       },
       "versions": [
@@ -97781,7 +98066,7 @@
           "vulnerability"
         ],
         "sortKeys": {
-          "github_stars": 223
+          "github_stars": 226
         }
       },
       "versions": [
@@ -98357,7 +98642,7 @@
       "versions": [
         {
           "version": "0.7.8",
-          "publishTimestamp": 1798630683,
+          "publishTimestamp": 1798716756,
           "source": {
             "type": "git",
             "url": "https://github.com/AIcivilization/dsh-pick",
@@ -98901,8 +99186,9 @@
     {
       "name": "dsh-plugin-alarm-clock",
       "title": "dsh-plugin-alarm-clock",
-      "description": "闹钟 / 倒计时：Moonlit 沉浸式桌面。全屏月夜壁纸 + 强玻璃面板，顶部世界时钟，闹钟列表 / 专注倒计时 / 快捷工具三栏仪表盘，底部秒表与今日提示；支持 4 套内置壁纸、自定义背景、提前提醒、全屏响铃和首次示例数据。",
+      "description": "闹钟 / 倒计时：Moonlit 沉浸式桌面。全屏月夜壁纸 + 强玻璃面板，顶部世界时钟，闹钟列表 / 专注倒计时 / 快捷工具三栏仪表盘，底部秒表与今日提示；支持 5 套内置壁纸、自定义背景、提前提醒、全屏响铃和首次示例数据。",
       "author": "zmengle",
+      "homepage": "https://github.com/zmengle/dsh-plugin-alarm-clock#readme",
       "repository": {
         "url": "https://github.com/zmengle/dsh-plugin-alarm-clock"
       },
@@ -98950,15 +99236,15 @@
       },
       "versions": [
         {
-          "version": "1.0.2",
-          "publishTimestamp": 1797958186,
+          "version": "1.0.3",
+          "publishTimestamp": 1798774663,
           "source": {
             "type": "git",
             "url": "https://github.com/zmengle/dsh-plugin-alarm-clock",
-            "commit": "cfc496f61565a48f5a92bc2086c2f1bd306109c7"
+            "commit": "ae4d884466679a9a12625bf5ffac24b5f40cfdee"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.4 <0.3.0-0 || >=0.3.0-rc.4 <0.4.0-0"
+            "dsh": ">=0.2.1-rc.4 <0.3.0-0 || >=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -98966,7 +99252,7 @@
     {
       "name": "dsh-plugin-android-apk",
       "title": "dsh-plugin-android-apk",
-      "description": "DSH bundle plugin: build an Android project folder into an APK. Missing toolchain pieces (JDK / Android SDK cmdline-tools / Gradle) are downloaded into the plugin's own toolchain folder automatically.",
+      "description": "DSH bundle plugin: build an Android Gradle project into an APK with host sandbox confinement, approval-based escalation, and verified toolchain downloads.",
       "repository": {
         "url": "https://github.com/memories-coder/DSH-plugin-android-apk"
       },
@@ -98982,15 +99268,15 @@
       },
       "versions": [
         {
-          "version": "0.2.4",
-          "publishTimestamp": 1790822106,
+          "version": "0.3.0",
+          "publishTimestamp": 1798778533,
           "source": {
             "type": "git",
             "url": "https://github.com/memories-coder/DSH-plugin-android-apk",
-            "commit": "913540e1ac3e7f70e45e72214cdb59978d147c29"
+            "commit": "729a38f724f7f2d831d44c4fa763eea8a6656ebf"
           },
           "engines": {
-            "dsh": ">=0.1.0-rc.6 <2"
+            "dsh": ">=0.2.1-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -99342,6 +99628,7 @@
       "name": "dsh-plugin-ark-image-gen",
       "title": "dsh-plugin-ark-image-gen",
       "description": "火山方舟 / 豆包 Seedream 生图插件：ark_generate_image / ark_image_gen_status 两个模型工具 + 内置 ark-image-gen 技能。密钥只读环境变量或插件配置。",
+      "author": "zmengle",
       "homepage": "https://github.com/zmengle/dsh-plugin-ark-image-gen#readme",
       "repository": {
         "url": "https://github.com/zmengle/dsh-plugin-ark-image-gen"
@@ -99368,15 +99655,15 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1793911094,
+          "version": "0.1.2",
+          "publishTimestamp": 1798774669,
           "source": {
             "type": "git",
             "url": "https://github.com/zmengle/dsh-plugin-ark-image-gen",
-            "commit": "cb2cda839d1a8b5af6ef2f3203e99dabca8abaca"
+            "commit": "45916fa7984522e66efa3b9dc10f5a6891939af9"
           },
           "engines": {
-            "dsh": ">=0.1.0-rc.1 <0.2.0-0 || >=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.4 <0.3.0-0 || >=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-rc.2 <0.5.0-0"
           }
         }
       ]
@@ -99462,15 +99749,15 @@
       },
       "versions": [
         {
-          "version": "2.1.2",
-          "publishTimestamp": 1797958560,
+          "version": "2.1.4",
+          "publishTimestamp": 1798774658,
           "source": {
             "type": "git",
             "url": "https://github.com/zmengle/dsh-plugin-artifacts",
-            "commit": "4f267b0de301ee4b1197b74f242c6236751fac5b"
+            "commit": "b629b413bae5ba78dcfe4d23ad77f4da591eddd8"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.4 <0.3.0-0 || >=0.3.0-rc.4 <0.4.0-0"
+            "dsh": ">=0.2.1-rc.4 <0.3.0-0 || >=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -99838,7 +100125,7 @@
           "tunnel"
         ],
         "sortKeys": {
-          "github_stars": 15
+          "github_stars": 16
         }
       },
       "versions": [
@@ -101144,7 +101431,7 @@
           "benchmark"
         ],
         "sortKeys": {
-          "github_stars": 2616
+          "github_stars": 2617
         }
       },
       "versions": [
@@ -101361,11 +101648,11 @@
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1798697883,
+          "publishTimestamp": 1798786362,
           "source": {
             "type": "git",
             "url": "https://github.com/qomob/dsh",
-            "commit": "6b7042c09f90bf3b761f9d30b2a4c4fa906b7511",
+            "commit": "3816efe464e1298dd4c966b132f3c59f07a4f5d6",
             "path": "plugin"
           }
         }
@@ -101485,7 +101772,7 @@
     {
       "name": "dsh-plugin-lan-proxy",
       "title": "dsh-plugin-lan-proxy",
-      "description": "dsh 局域网反代插件：把 dsh 的回环 Web UI 通过 0.0.0.0 反代暴露到局域网，开关/状态/启动日志嵌入设置页；并固定工作区选择为网页内嵌目录浏览（远程可选宿主目录）；转发时按规则表改写前端 JS，解除 dsh 对非回环来源的设置页封锁。",
+      "description": "dsh 0.4.0 局域网反代插件：把 dsh 的回环 Web UI 通过 0.0.0.0 反代暴露到局域网，开关/状态/启动日志嵌入设置页；并固定工作区选择为网页内嵌目录浏览（远程可选宿主目录）；转发时按规则表改写前端 JS，解除 dsh 对非回环来源的设置页封锁。",
       "repository": {
         "url": "https://github.com/liveqte/dsh-lan-proxy"
       },
@@ -101517,12 +101804,12 @@
       },
       "versions": [
         {
-          "version": "0.4.1",
-          "publishTimestamp": 1788525328,
+          "version": "0.5.1",
+          "publishTimestamp": 1798724766,
           "source": {
             "type": "git",
             "url": "https://github.com/liveqte/dsh-lan-proxy",
-            "commit": "5506d6cd21cff7cf74528eb3659569bf7dd44fe7"
+            "commit": "5d4e0bc2cd00c50065166d56c95cc62d4b4db52c"
           }
         }
       ]
@@ -101902,11 +102189,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798707137,
+          "publishTimestamp": 1798780095,
           "source": {
             "type": "git",
             "url": "https://github.com/TheYoungChen/dsh-plugin-market",
-            "commit": "8894de6e09092a540a4dc222cc4553af6dab7ce2"
+            "commit": "f9eace2cdf4c6282ea8edd6050648188d8f8c71d"
           }
         }
       ]
@@ -103408,7 +103695,7 @@
           "tailscale"
         ],
         "sortKeys": {
-          "github_stars": 10
+          "github_stars": 11
         }
       },
       "versions": [
@@ -104161,15 +104448,15 @@
       },
       "versions": [
         {
-          "version": "1.12.1",
-          "publishTimestamp": 1797958557,
+          "version": "1.12.2",
+          "publishTimestamp": 1798774652,
           "source": {
             "type": "git",
             "url": "https://github.com/zmengle/dsh-plugin-sticky-wall",
-            "commit": "6199e6bb27f8bdc998bb0a18d8e483a0358914f3"
+            "commit": "0be6be21e00691909e71900798e783cb156aa002"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.4 <0.3.0-0 || >=0.3.0-rc.4 <0.4.0-0"
+            "dsh": ">=0.2.1-rc.4 <0.3.0-0 || >=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -105566,6 +105853,41 @@
       ]
     },
     {
+      "name": "dsh-pneuma",
+      "title": "dsh-pneuma",
+      "description": "Dedicated BOT sessions with independent, cache-safe layered long-term memory in your DeepSeek Harness sidebar.",
+      "homepage": "https://github.com/keliwang/Pneuma#readme",
+      "repository": {
+        "url": "https://github.com/keliwang/Pneuma"
+      },
+      "metadata": {
+        "labels": [
+          "deepseek-harness",
+          "deepseek-harness-plugin",
+          "deepseek-harness-plugins",
+          "dsh",
+          "dsh-plugin"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1798784484,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/keliwang/Pneuma",
+            "commit": "c2c8eb3285443eaf44645abbbfefc8bd0f3182d0"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-pocket",
       "title": "dsh-pocket",
       "description": "把 DeepSeek Harness 装进你的口袋：一个包、一个设置页，手机扫码即同步访问电脑上的 DSH（局域网 + 公网，实时同屏）。",
@@ -106467,12 +106789,12 @@
       },
       "versions": [
         {
-          "version": "0.4.7",
-          "publishTimestamp": 1798702162,
+          "version": "0.4.8",
+          "publishTimestamp": 1798718117,
           "source": {
             "type": "git",
             "url": "https://github.com/gosutry/dsh-preset-freehand-like",
-            "commit": "8d6a1924238b6d9cd6b5db663da2456dcaa650ff"
+            "commit": "b8eab735abd0ac9e9ebfa440947ea3377e3e88e0"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.2 <1.0.0-0"
@@ -106629,7 +106951,7 @@
           "cordis-plugin"
         ],
         "sortKeys": {
-          "github_stars": 111
+          "github_stars": 113
         }
       },
       "versions": [
@@ -106728,7 +107050,7 @@
       "versions": [
         {
           "version": "0.8.6",
-          "publishTimestamp": 1798527514,
+          "publishTimestamp": 1798721538,
           "source": {
             "type": "git",
             "url": "https://github.com/xbzbing/dsh-privacy-gateway",
@@ -106898,12 +107220,12 @@
       },
       "versions": [
         {
-          "version": "0.7.1",
-          "publishTimestamp": 1798676863,
+          "version": "0.7.2",
+          "publishTimestamp": 1798774292,
           "source": {
             "type": "git",
             "url": "https://github.com/Ginorva/dsh-progress",
-            "commit": "e21eec14b8174f5b456a5f36b4beff626e44366c"
+            "commit": "824a0399aa70fa85751d662b2671aa1f88134ebe"
           },
           "engines": {
             "dsh": "^0.3.0-rc.5 || >=0.4.0-alpha.1 <0.5.0-0"
@@ -108182,7 +108504,7 @@
           "qoder"
         ],
         "sortKeys": {
-          "github_stars": 38
+          "github_stars": 37
         }
       },
       "versions": [
@@ -108770,7 +109092,7 @@
           "agent"
         ],
         "sortKeys": {
-          "github_stars": 7717
+          "github_stars": 7748
         }
       },
       "versions": [
@@ -109790,11 +110112,11 @@
       "versions": [
         {
           "version": "0.6.0",
-          "publishTimestamp": 1798169627,
+          "publishTimestamp": 1798718906,
           "source": {
             "type": "git",
             "url": "https://github.com/junhuangdev/dsh-plugins",
-            "commit": "f2945d2ab0bf2556407270e3560d1b4dc4cf7085",
+            "commit": "e7bd26074d38a41df38464982e842e2b94431b88",
             "path": "plugins/dsh-quota-board"
           }
         }
@@ -109870,12 +110192,12 @@
       },
       "versions": [
         {
-          "version": "0.13.5",
-          "publishTimestamp": 1798159983,
+          "version": "0.13.7",
+          "publishTimestamp": 1798791011,
           "source": {
             "type": "git",
             "url": "https://github.com/bslab-cn/dsh-quota-gemini-bslab",
-            "commit": "670b3455b7afec7de73568bca768931484d05f0e"
+            "commit": "b3cda55a59955684e8e947b017251a9223c0be9b"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
@@ -110964,7 +111286,7 @@
           "local"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         }
       },
       "versions": [
@@ -112601,7 +112923,7 @@
           "notebook"
         ],
         "sortKeys": {
-          "github_stars": 78
+          "github_stars": 79
         }
       },
       "versions": [
@@ -113410,7 +113732,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 64
+          "github_stars": 63
         }
       },
       "versions": [
@@ -113482,7 +113804,7 @@
           "dsh-plugin"
         ],
         "sortKeys": {
-          "github_stars": 39
+          "github_stars": 40
         }
       },
       "versions": [
@@ -117028,11 +117350,11 @@
       "versions": [
         {
           "version": "0.1.2",
-          "publishTimestamp": 1798689549,
+          "publishTimestamp": 1798713015,
           "source": {
             "type": "git",
             "url": "https://github.com/Li-0803/dsh-session-search",
-            "commit": "cc1d83e68a7e2428c129eaceeb573eacd1723350"
+            "commit": "5e999a2fda75decb1575a1ea4eb1953f33a4d680"
           },
           "engines": {
             "dsh": ">=0.2.3 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
@@ -119550,15 +119872,15 @@
       },
       "versions": [
         {
-          "version": "0.2.4",
-          "publishTimestamp": 1794584317,
+          "version": "0.2.5",
+          "publishTimestamp": 1798781950,
           "source": {
             "type": "git",
             "url": "https://github.com/snaiheihei/dsh-siyuan-export",
-            "commit": "9110914d56e0b22c1a69e541d3f77a707d964c51"
+            "commit": "aee776b6eac53f01a3be1fa634ad757bc9b63e8a"
           },
           "engines": {
-            "dsh": ">=0.2.2-rc.1 <0.3.0"
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0 || >=0.5.0-rc.1 <0.6.0-0 || >=0.6.0-rc.1 <0.7.0-0 || >=0.7.0-rc.1 <0.8.0-0 || >=0.8.0-rc.1 <0.9.0-0 || >=0.9.0-rc.1 <0.10.0-0"
           }
         }
       ]
@@ -119685,11 +120007,11 @@
       "versions": [
         {
           "version": "0.2.1",
-          "publishTimestamp": 1798169627,
+          "publishTimestamp": 1798718906,
           "source": {
             "type": "git",
             "url": "https://github.com/junhuangdev/dsh-plugins",
-            "commit": "f2945d2ab0bf2556407270e3560d1b4dc4cf7085",
+            "commit": "e7bd26074d38a41df38464982e842e2b94431b88",
             "path": "plugins/dsh-skill-ledger"
           }
         }
@@ -120566,15 +120888,15 @@
       },
       "versions": [
         {
-          "version": "3.0.2",
-          "publishTimestamp": 1797671125,
+          "version": "3.0.3",
+          "publishTimestamp": 1798792099,
           "source": {
             "type": "git",
             "url": "https://github.com/charles-fin-leo-mc/dsh-skin-liquid-pistachio",
-            "commit": "213df669da94523532b5d175cd900b2c354555fa"
+            "commit": "7dd7a888f71dd59469ea687e396b6853cc7810cb"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.2 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+            "dsh": ">=0.2.0-rc.2"
           }
         }
       ]
@@ -120696,12 +121018,12 @@
       },
       "versions": [
         {
-          "version": "0.1.87",
-          "publishTimestamp": 1798674555,
+          "version": "0.1.89",
+          "publishTimestamp": 1798750059,
           "source": {
             "type": "git",
             "url": "https://github.com/kingOfSoySauce/dsh-skin-market",
-            "commit": "e014cb3ccf1d23c119fe3fb75cd2a83ee7b6c22a"
+            "commit": "356ca7bb7f11336cd571217d6f97cb5725da60cf"
           }
         }
       ]
@@ -121269,15 +121591,15 @@
       },
       "versions": [
         {
-          "version": "0.1.8",
-          "publishTimestamp": 1797343644,
+          "version": "0.1.9",
+          "publishTimestamp": 1798781474,
           "source": {
             "type": "git",
             "url": "https://github.com/snaiheihei/dsh-snail-memory",
-            "commit": "9397cad54fb18e46a8d6dc6ff7f0da86d5fdd05f"
+            "commit": "f684d8704223bde8eb039e995307afd6f050197b"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+            "dsh": ">=0.2.1-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0 || >=0.4.0-rc.1 <0.5.0-0 || >=0.5.0-rc.1 <0.6.0-0 || >=0.6.0-rc.1 <0.7.0-0 || >=0.7.0-rc.1 <0.8.0-0 || >=0.8.0-rc.1 <0.9.0-0 || >=0.9.0-rc.1 <0.10.0-0"
           }
         }
       ]
@@ -122554,7 +122876,7 @@
           "盯盘"
         ],
         "sortKeys": {
-          "github_stars": 89
+          "github_stars": 88
         }
       },
       "versions": [
@@ -123164,11 +123486,11 @@
       "versions": [
         {
           "version": "1.1.2",
-          "publishTimestamp": 1798460135,
+          "publishTimestamp": 1798728925,
           "source": {
             "type": "git",
             "url": "https://github.com/SpaceRelay/dsh-subagent-control",
-            "commit": "16890eb68d457682cc6d5b99b22883d27b152277"
+            "commit": "631d2fd464dbb7af70b605c27d180a12fc35ffcd"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.1"
@@ -123748,17 +124070,17 @@
           "失败切换"
         ],
         "sortKeys": {
-          "github_stars": 101
+          "github_stars": 105
         }
       },
       "versions": [
         {
-          "version": "1.5.1",
-          "publishTimestamp": 1798569389,
+          "version": "1.6.0",
+          "publishTimestamp": 1798794705,
           "source": {
             "type": "git",
             "url": "https://github.com/angel291592/dsh-submodel",
-            "commit": "582ba202d2bffcd23ae48d7cc2f419be49c93f8d"
+            "commit": "f464498075f676d3bf0a3fbb0fe62470429c2ad6"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
@@ -124373,7 +124695,7 @@
           "productivity"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         }
       },
       "versions": [
@@ -124408,7 +124730,7 @@
           "plugin"
         ],
         "sortKeys": {
-          "github_stars": 1462
+          "github_stars": 1466
         }
       },
       "versions": [
@@ -125200,11 +125522,11 @@
       "versions": [
         {
           "version": "0.4.3",
-          "publishTimestamp": 1798437652,
+          "publishTimestamp": 1798742761,
           "source": {
             "type": "git",
             "url": "https://github.com/Haoxiang-Fant/dsh-task-notice",
-            "commit": "f18e18173d0093ddb8382de6496a735aa79dfd5b"
+            "commit": "d6a3914064922d824108f1a5b0ce06d2281bad58"
           }
         }
       ]
@@ -128187,15 +128509,15 @@
       },
       "versions": [
         {
-          "version": "0.3.18",
-          "publishTimestamp": 1797342508,
+          "version": "0.3.19",
+          "publishTimestamp": 1798726856,
           "source": {
             "type": "git",
             "url": "https://github.com/jkStars/dsh-token-usage-stats",
-            "commit": "18b0809741c407d74c8f890d4e84aee2b28f46c1"
+            "commit": "dba1ee93f167fa4bb72178682559b3678986089e"
           },
           "engines": {
-            "dsh": "^0.3.0-rc.2"
+            "dsh": "^0.4.0-rc.2"
           }
         }
       ]
@@ -128772,12 +129094,12 @@
       },
       "versions": [
         {
-          "version": "0.1.14",
-          "publishTimestamp": 1798559387,
+          "version": "0.1.15",
+          "publishTimestamp": 1798732760,
           "source": {
             "type": "git",
             "url": "https://github.com/vrvtvy/dsh-tool-policy-manager",
-            "commit": "8e0c71429d4ba2f6db8461d7b01f2133c0a55a2a"
+            "commit": "fb18e6909fb228cfb40ef59cb179ba7ed86fb0f8"
           },
           "engines": {
             "dsh": "^0.4.0-alpha.1"
@@ -129774,7 +130096,7 @@
           "supply-chain"
         ],
         "sortKeys": {
-          "github_stars": 5
+          "github_stars": 6
         }
       },
       "versions": [
@@ -131030,7 +131352,7 @@
           "updates"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         }
       },
       "versions": [
@@ -133082,15 +133404,15 @@
       },
       "versions": [
         {
-          "version": "0.2.2",
-          "publishTimestamp": 1797564994,
+          "version": "0.3.0",
+          "publishTimestamp": 1798788315,
           "source": {
             "type": "git",
             "url": "https://github.com/QiNFPV/dsh-voice-dialog",
-            "commit": "4ea06d35cf4fdc4141efe1e4ff49c4d58936a056"
+            "commit": "9ee94163c195daab92286b4aafbe55d85cfef200"
           },
           "engines": {
-            "dsh": "^0.3.0-rc.2"
+            "dsh": "^0.4.0-rc.2"
           }
         }
       ]
@@ -133173,6 +133495,38 @@
             "type": "git",
             "url": "https://github.com/zRa1ny/dsh-voice-input-plugin",
             "commit": "b08b3e340c3ab0b02c655e81c85e1d2bea4f0d65"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-voice-notes-bundle",
+      "title": "dsh-voice-notes-bundle",
+      "description": "M10 AI Voice Notes composition: experimental speech suite plus the voice notes host and client plugins",
+      "repository": {
+        "url": "https://github.com/baihui3311/dsh-voice",
+        "directory": "packages/experimental/voice-notes-bundle"
+      },
+      "metadata": {
+        "labels": [
+          "deepseek-harness",
+          "deepseek-harness-plugins",
+          "dsh-plugin",
+          "m10cloud"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1798767450,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/baihui3311/dsh-voice",
+            "commit": "2fdb01ab167ca4c55c382ca9845c2a881ca5c5f7",
+            "path": "packages/experimental/voice-notes-bundle"
           }
         }
       ]
@@ -133289,7 +133643,7 @@
           "network-guard"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         }
       },
       "versions": [
@@ -135319,15 +135673,15 @@
       },
       "versions": [
         {
-          "version": "0.3.0",
-          "publishTimestamp": 1797140701,
+          "version": "0.4.0",
+          "publishTimestamp": 1798779186,
           "source": {
             "type": "git",
             "url": "https://github.com/Mekansm1/DSH-WebGIS",
-            "commit": "ef6e4d13d1cbdedc20fc0417c58f21bedaab24c1"
+            "commit": "0d86a4cfcf074d515362b7976b7b61b4e10f6928"
           },
           "engines": {
-            "dsh": "^0.3.0-rc.1"
+            "dsh": "^0.4.0-rc.2"
           }
         }
       ]
@@ -135506,7 +135860,7 @@
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1798161305,
+          "publishTimestamp": 1798793825,
           "source": {
             "type": "git",
             "url": "https://github.com/QuantumKuba/dsh-webstack",
@@ -136159,11 +136513,11 @@
       "versions": [
         {
           "version": "2.5.5",
-          "publishTimestamp": 1798627085,
+          "publishTimestamp": 1798713727,
           "source": {
             "type": "git",
             "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume",
-            "commit": "ab40261107d4d1701aeec02a96f27ddfa20c5533"
+            "commit": "6d250466fd12517f5e1e0356a280b018af7343aa"
           },
           "engines": {
             "dsh": ">=0.1.0-rc.6 <=0.4.0-rc.1"
@@ -136281,11 +136635,11 @@
       "versions": [
         {
           "version": "1.0.2",
-          "publishTimestamp": 1798707724,
+          "publishTimestamp": 1798795592,
           "source": {
             "type": "git",
             "url": "https://github.com/Bemly/dsh-plug",
-            "commit": "302e93e3bfe1273a62a5a9ffda28d97c5fb68d95",
+            "commit": "b70ce28a3e14f7258812ae094302fd91725012d1",
             "path": "bundles/whale-tail-plug"
           }
         }
@@ -136366,17 +136720,17 @@
           "widget"
         ],
         "sortKeys": {
-          "github_stars": 7806
+          "github_stars": 7818
         }
       },
       "versions": [
         {
-          "version": "0.5.0",
-          "publishTimestamp": 1798693541,
+          "version": "0.5.1",
+          "publishTimestamp": 1798731566,
           "source": {
             "type": "git",
             "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget",
-            "commit": "86e995fb932393919503f5265fb2b06aa1038003"
+            "commit": "2a54a6e9a2a64cf082212f8d94bb218ebc385d4b"
           },
           "engines": {
             "dsh": ">=0.2.3-alpha.2"
@@ -136674,15 +137028,15 @@
       },
       "versions": [
         {
-          "version": "0.3.3",
-          "publishTimestamp": 1797279496,
+          "version": "0.3.4",
+          "publishTimestamp": 1798793221,
           "source": {
             "type": "git",
             "url": "https://github.com/xinspark/dsh-win-pwsh7",
-            "commit": "9f849248729d1bc0c0b4f94a12d2e5d17c42fd07"
+            "commit": "539479f546a7e205829eb5f1b6a1b0a787c70cfa"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.3 <0.4.0-0"
+            "dsh": ">=0.2.1-rc.3 <0.5.0-0"
           }
         }
       ]
@@ -136734,7 +137088,7 @@
           "minimal-mode"
         ],
         "sortKeys": {
-          "github_stars": 177
+          "github_stars": 178
         }
       },
       "versions": [
@@ -137888,15 +138242,15 @@
       },
       "versions": [
         {
-          "version": "0.5.0",
-          "publishTimestamp": 1797470077,
+          "version": "0.5.1",
+          "publishTimestamp": 1798711950,
           "source": {
             "type": "git",
             "url": "https://github.com/czyt1988/dsh-workflow-orchestrator",
-            "commit": "2819c23f27172b2ab217d5518bc70131498f1285"
+            "commit": "aae970bdffc7f8fa76460baf53c238506e781e2d"
           },
           "engines": {
-            "dsh": ">=0.2.2-rc.3 <0.4.0-0 || >=0.3.0-0 <0.4.0-0"
+            "dsh": ">=0.2.2-rc.3 <0.4.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0"
           }
         }
       ]
@@ -138361,6 +138715,54 @@
             "type": "git",
             "url": "https://github.com/Honghe/dsh-workspace-file-export",
             "commit": "d7bc4232a0b1b0fe11f2108e0aa92378ffe945e9"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-workspace-file-references",
+      "title": "dsh-workspace-file-references",
+      "description": "List files and folders from every directory of a session's workspace environment in the @ mention menu.",
+      "author": "vrvtvy",
+      "homepage": "https://github.com/vrvtvy/dsh-workspace-file-references#readme",
+      "repository": {
+        "url": "https://github.com/vrvtvy/dsh-workspace-file-references"
+      },
+      "metadata": {
+        "labels": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-desktop",
+          "dsh-plugin",
+          "dsh-plugin-desktop",
+          "dsh-plugin-market",
+          "file-reference"
+        ],
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "file-reference",
+          "workspace",
+          "multi-directory",
+          "mention",
+          "at-mention"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1798794373,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/vrvtvy/dsh-workspace-file-references",
+            "commit": "7add9ddffe45786898916ffb0184b3f6d090fbe8"
+          },
+          "engines": {
+            "dsh": ">=0.4.1-alpha.1"
           }
         }
       ]
@@ -139432,11 +139834,11 @@
       "versions": [
         {
           "version": "0.7.15",
-          "publishTimestamp": 1798704172,
+          "publishTimestamp": 1798795313,
           "source": {
             "type": "git",
             "url": "https://github.com/dsh-wsl-workspace-maintainers/dsh-wsl-workspace",
-            "commit": "a269b490c0acebdf4ac02f2fe956889d3f7143d1"
+            "commit": "e882fcb6455ed2f897205028dd335a5d19861dad"
           }
         }
       ]
@@ -139750,12 +140152,12 @@
       },
       "versions": [
         {
-          "version": "0.11.0",
-          "publishTimestamp": 1798175657,
+          "version": "0.12.0",
+          "publishTimestamp": 1798789256,
           "source": {
             "type": "git",
             "url": "https://github.com/ccr-wer/dsh-xmarket",
-            "commit": "a0d26cf6357673150c88002fd897f1ac872a4bd2"
+            "commit": "cddc64a3372b0f8da28d1e8d9990bded4ab687f3"
           }
         }
       ]
@@ -139788,7 +140190,7 @@
           "guard-panel"
         ],
         "sortKeys": {
-          "github_stars": 0
+          "github_stars": 1
         }
       },
       "versions": [
@@ -140171,6 +140573,35 @@
       ]
     },
     {
+      "name": "dsh-yzmusic-dock",
+      "title": "dsh-yzmusic-dock",
+      "description": "蓝色音符按钮：输入框表情按钮右边，点开是音乐播放器；支持导入本地 mp3、搜索/排序歌单与两步删除确认。",
+      "repository": {
+        "url": "https://github.com/yzmika/dsh-yzmusic-dock"
+      },
+      "metadata": {
+        "labels": [
+          "dsh-plugin",
+          "dsh-plugin-bundle",
+          "dsh-plugin-market"
+        ],
+        "sortKeys": {
+          "github_stars": 1
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798790707,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yzmika/dsh-yzmusic-dock",
+            "commit": "ab60ff3e454f141cc12bcffcae3cb2087ec75503"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-zack-todocalendar",
       "title": "dsh-zack-todocalendar",
       "description": "Day, week, and month calendar over six fixed daily blocks, with goals and a per-goal notebook (progress, blockers, ideas, timeline) in markdown, plus spaced review, for DeepSeek Harness.",
@@ -140247,11 +140678,11 @@
       "versions": [
         {
           "version": "1.0.4",
-          "publishTimestamp": 1798707724,
+          "publishTimestamp": 1798795592,
           "source": {
             "type": "git",
             "url": "https://github.com/Bemly/dsh-plug",
-            "commit": "302e93e3bfe1273a62a5a9ffda28d97c5fb68d95",
+            "commit": "b70ce28a3e14f7258812ae094302fd91725012d1",
             "path": "bundles/zako-hub"
           }
         }
@@ -140748,6 +141179,51 @@
       ]
     },
     {
+      "name": "dshpet-dshwe",
+      "title": "dshpet-dshwe",
+      "description": "吃白饭的蓝色大肥鱼，赖在 DeepSeek Harness 里不走了。平时爱玩魔方、爱吃各种零食、偶尔打个盹，闲不住就在桌面上溜达两圈，被你拖来甩去也照旧赖着；你忙起来它跟着忙前忙后，也会帮你打理余额钱包，闲下来爱碎碎念，还乐意陪你唠两句。",
+      "homepage": "https://github.com/Fish-under-sea/dshpet-dshwe#readme",
+      "repository": {
+        "url": "https://github.com/qq1902828802/feiyu-unified",
+        "directory": "vendor/dshpet-dshwe"
+      },
+      "metadata": {
+        "labels": [
+          "dsh-plugin",
+          "dsh-plugin-bundle"
+        ],
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "desktop-pet",
+          "pet",
+          "floating-widget",
+          "web-ui",
+          "cordis",
+          "react"
+        ],
+        "sortKeys": {
+          "github_stars": 0
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1798795327,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/qq1902828802/feiyu-unified",
+            "commit": "52d3266e84278f040f592ab6196021fb9dca0e70",
+            "path": "vendor/dshpet-dshwe"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
       "name": "dst-lst_input_optimizer",
       "title": "dst-lst_input_optimizer",
       "description": "Adds an /optimize slash command that rewrites the composer input with a configurable model, opens an editable review window, and sends only the confirmed text to the session model.",
@@ -141082,11 +141558,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797167036,
+          "publishTimestamp": 1798729387,
           "source": {
             "type": "git",
             "url": "https://github.com/xiaoyuanwang220/geoteacher_preset",
-            "commit": "739eae9cc34eb21c7cef748139b97cd1e8064650",
+            "commit": "2baaaeefa316ab8f761b45bfc8fc583eb86fac53",
             "path": "packages/geospark-ai-host"
           }
         }
@@ -141095,7 +141571,7 @@
     {
       "name": "geospark-ai-lesson",
       "title": "geospark-ai-lesson",
-      "description": "GeoSparkAI 课程方案业务 Bundle（T0 原型：课程控制器 + 隔离构思子预设 + 工作台蓝图卡片）",
+      "description": "高中地理备课技能、教材查询与文档渲染",
       "repository": {
         "url": "https://github.com/xiaoyuanwang220/geoteacher_preset",
         "directory": "packages/geospark-ai-lesson"
@@ -141119,11 +141595,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797167036,
+          "publishTimestamp": 1798729387,
           "source": {
             "type": "git",
             "url": "https://github.com/xiaoyuanwang220/geoteacher_preset",
-            "commit": "739eae9cc34eb21c7cef748139b97cd1e8064650",
+            "commit": "2baaaeefa316ab8f761b45bfc8fc583eb86fac53",
             "path": "packages/geospark-ai-lesson"
           }
         }
@@ -141155,11 +141631,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797167036,
+          "publishTimestamp": 1798729387,
           "source": {
             "type": "git",
             "url": "https://github.com/xiaoyuanwang220/geoteacher_preset",
-            "commit": "739eae9cc34eb21c7cef748139b97cd1e8064650",
+            "commit": "2baaaeefa316ab8f761b45bfc8fc583eb86fac53",
             "path": "packages/dsh-geo-teacher-ui"
           }
         }
@@ -141819,7 +142295,7 @@
           "论文流水线"
         ],
         "sortKeys": {
-          "github_stars": 31
+          "github_stars": 30
         }
       },
       "versions": [
@@ -141991,11 +142467,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1798628226,
+          "publishTimestamp": 1798715785,
           "source": {
             "type": "git",
             "url": "https://github.com/xeonphi1/memlikehuman",
-            "commit": "1f2a2eb3b9ce92cd7d77db2af79cdb6c3b506214"
+            "commit": "de31d6d5d7d182b511bdab9381e8e411937a470c"
           },
           "engines": {
             "dsh": "0.2.1-rc.3"
@@ -142312,7 +142788,7 @@
           "data-visualization"
         ],
         "sortKeys": {
-          "github_stars": 2
+          "github_stars": 5
         }
       },
       "versions": [
@@ -143376,7 +143852,7 @@
           "guard"
         ],
         "sortKeys": {
-          "github_stars": 1
+          "github_stars": 2
         }
       },
       "versions": [
